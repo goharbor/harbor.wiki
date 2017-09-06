@@ -2,12 +2,12 @@
  
 1>When install Harbor it report follow Error:
 
-`Traceback (most recent call last):
+```Traceback (most recent call last):
   File "./prepare", line 110, in <module>
     validate(rcp, args)
   File "./prepare", line 31, in validate
     raise Exception("Error: The path for certificate: %s is invalid" % cert_path)
-Exception: Error: The path for certificate: /data/cert/server.crt is invalid`
+Exception: Error: The path for certificate: /data/cert/server.crt is invalid```
 
 **Root cause:**
 This error was caused by when you enable https on harbor.cfg but don't have "/data" directory and create the harbor server ca certificate and server certificate
@@ -30,5 +30,9 @@ https://github.com/vmware/harbor/issues/2171
 ## Replication
 1>What happens if I update a same name image to Harbor with replication enabled?
 
-[A] It will overwrite the images both on the source and destination Harbor server
+[**A**] It will overwrite the images both on the source and destination Harbor server
 ## Vulnerability scan
+
+1> Can I use the scan functionality when Harbor has not internet access?
+
+[**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: [Import Clair vulnerability data](https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)

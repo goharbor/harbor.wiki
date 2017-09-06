@@ -25,10 +25,10 @@ https://github.com/vmware/harbor/pull/2621
 
 https://github.com/vmware/harbor/issues/2171
 
-#Usage
+# Usage
 
-##Replication
+## Replication
 1>What happens if I update a same name image to Harbor with replication enabled?
 
 [A] It will overwrite the images both on the source and destination Harbor server
-##Vulnerability scan
+## Vulnerability scan

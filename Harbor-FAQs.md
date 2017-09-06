@@ -14,3 +14,13 @@ This error was caused by when you enable https on harbor.cfg but don't have "/da
 
 **Solution:**
 Make sure you have a /data directory and follow the step in [enable https](https://github.com/vmware/harbor/blob/master/docs/configure_https.md)
+
+2>Does Harbor Support HA
+
+Harbor currently does not publicly support HA. But there are some discussions in the community to setup Harbor HA without modify Harbor code.
+
+https://github.com/vmware/harbor/issues/2691
+
+https://github.com/vmware/harbor/pull/2621
+
+https://github.com/vmware/harbor/issues/2171

@@ -36,3 +36,7 @@ https://github.com/vmware/harbor/issues/2171
 1> Can I use the scan functionality when Harbor has no internet access?
 
 [**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: [Import Clair vulnerability data](https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)
+
+1> Why can not push image 192.168.0.1/hello-world:latest to Harbor?
+
+[**A**] At least two namespaces are needed for repository name in Harbor, so tag the image as 192.168.0.1/project_name/hello-world:latest should fix this. (Create the project on the web page first) 

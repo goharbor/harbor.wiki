@@ -33,6 +33,6 @@ https://github.com/vmware/harbor/issues/2171
 [**A**] It will overwrite the images both on the source and destination Harbor server
 ## Vulnerability scan
 
-1> Can I use the scan functionality when Harbor has not internet access?
+1> Can I use the scan functionality when Harbor has no internet access?
 
 [**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: [Import Clair vulnerability data](https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)

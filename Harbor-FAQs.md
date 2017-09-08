@@ -32,9 +32,6 @@ https://github.com/vmware/harbor/issues/2171
 
 [**A**] It will overwrite the images both on the source and destination Harbor server
 
-2>I have project name like "xxxx-yyyy" when setup a replication , it report 500 error in jobservice.
-
-[**A**] this is because currently harbor don't support '-' character in the project name. please change the project name to xxxx_yyyy or others that don't have '-'. 
 
 ## Vulnerability scan
 

@@ -25,6 +25,10 @@ https://github.com/vmware/harbor/pull/2621
 
 https://github.com/vmware/harbor/issues/2171
 
+3>How to customize the port that Harbor listens on?
+
+[**A**] Please refer to the [installation guide](https://github.com/vmware/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a-customized-port).
+
 # Usage
 
 ## Replication

@@ -47,3 +47,14 @@ https://github.com/vmware/harbor/issues/2171
 1> Why can not push image 192.168.0.1/hello-world:latest to Harbor?
 
 [**A**] At least two namespaces are needed for repository name in Harbor, so tag the image as 192.168.0.1/project_name/hello-world:latest should fix this. (Create the project on the web page first) 
+
+## API
+1> how to access Harbor API.
+[**A**] First you need to get a token
+curl -i -k -u admin:Harbor12345 https://10.192.212.107/service/token?account=admin\&service=harbor-registry\&scope=repository:library/mysql/5.6.35:pull,push
+
+possible stop include pull,*, push
+
+Then you can use token to issue registry API( You can refer the registry official document for the api list)
+
+curl -k -v -H "Content-Type: application/json" -H "Authorization:  Bearer longlongtokenxxxxx“ -X GET https://10.192.212.107/v2/library/mysql/5.6.35/manifests/latest

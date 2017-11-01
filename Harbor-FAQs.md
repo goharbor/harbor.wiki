@@ -36,6 +36,10 @@ https://github.com/vmware/harbor/issues/2171
 
 [**A**] It will overwrite the images both on the source and destination Harbor server
 
+2>Got `504 Gateway Time-out` error when replicating big images.
+
+[**A**] Please refer to issue [3446](https://github.com/vmware/harbor/issues/3446).
+
 
 ## Vulnerability scan
 

@@ -29,9 +29,11 @@ https://github.com/vmware/harbor/issues/2171
 
 [**A**] Please refer to the [installation guide](https://github.com/vmware/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a-customized-port).
 
-3> How to initialized Harbor DB when use external database.
+
+4> How to initialized Harbor DB when use external database.
 
 Please refer [load-harbor-db-schema](https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db-schema)
+
 # Usage
 
 ## Replication

@@ -15,24 +15,14 @@ This error was caused by when you enable https on harbor.cfg but don't have "/da
 **Solution:**
 Make sure you have a /data directory and follow the step in [enable https](https://github.com/vmware/harbor/blob/master/docs/configure_https.md)
 
-2>Does Harbor Support HA
-
-Harbor currently does not publicly support HA. But there are some discussions in the community to setup Harbor HA without modify Harbor code.
-
-https://github.com/vmware/harbor/issues/2691
-
-https://github.com/vmware/harbor/pull/2621
-
-https://github.com/vmware/harbor/issues/2171
-
-3>How to customize the port that Harbor listens on?
+2>How to customize the port that Harbor listens on?
 
 [**A**] Please refer to the [installation guide](https://github.com/vmware/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a-customized-port).
 
 
-4> How to initialized Harbor DB when use external database.
+3> How to initialized Harbor DB when use external database.
 
-Please refer [load-harbor-db-schema](https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db-schema)
+[**A**]Please refer [load-harbor-db-schema](https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db-schema)
 
 # Usage
 

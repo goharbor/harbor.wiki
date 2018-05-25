@@ -6,7 +6,7 @@
 
 [将人工智能带到物联网边界(2)](http://mp.weixin.qq.com/s?__biz=MzA3Mzk0NDczMw==&mid=2455680484&idx=1&sn=4139d5c76152d04610a3e005eb5282d3&chksm=88ad4e16bfdac7002fc2a99e459039f224a1ce0c42f4c618a3142ac0af50748d552266830432&scene=21#wechat_redirect)
 
-
+![](https://mmbiz.qpic.cn/mmbiz_png/aFTGJSzj2Fd4Pkb1KnGRGT66wxK045OGjubZg8icbXFNMmPSPB0LibbrgPdLjtkHib5ZSGj4iaQibJBjoSr4lBDC61g/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1)
 
 然而在中国的Azure上面，ACR还没有落地，IOT Edge处于预览阶段，那么我们如何来构建IOT Edge环境昵？在中国部署和海外Azure上部署又有什么不同昵？本文介绍如何使用开源的容器注册表Harbor和Azure IOT Edge构建边缘智能环境。
 

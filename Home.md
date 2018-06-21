@@ -16,6 +16,6 @@ Welcome to the Wiki homepage of Project Harbor!
 * [Harbor Delivers a Trusted Cloud Native Registry](https://blogs.vmware.com/cloudnative/2018/06/14/harbor-delivers-a-trusted-cloud-native-registry/)
 
 ## Scheduled Conf Calls
-|------------------|--------------|----------------|----------------|
-|  Scheduled Time  |   Attendees  | Conf Recording |  Main Topic    |
-
+|      Scheduled Time    |   Attendees  | Conf Recording |                 Main Topic              |
+|------------------------|--------------|----------------|-----------------------------------------|
+| 2018/06/20 20:30-21:00 |   5          |[Recording](https://VMware.zoom.us/recording/share/FHRk_lYCD0zk4vL7LXtD1OpMaOMHFVFk-bUsGgr-adewIumekTziMw )                | Review incubating project 'Nowa'        |

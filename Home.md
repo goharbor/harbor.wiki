@@ -25,6 +25,5 @@ Welcome to the Wiki homepage of Project Harbor!
    * Refine the UI to be aligned with new harbor UI
    * Move the main logic code to backend API
    * Enhance the backend manifest getting API to get more details
-   * Improve the feature to be similar to `docker history`
- |
+   * Improve the feature to be similar to `docker history`|
 |  PLANNING| | | | |

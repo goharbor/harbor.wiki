@@ -10,8 +10,8 @@ Welcome to the Wiki homepage of Project Harbor!
 * [Release 1.5.1](https://github.com/vmware/harbor/wiki/Release-1.5.1)
 
 ## User cases:
-* [Harbor+Auzre IOT Edge (Chinese Language)](https://github.com/vmware/harbor/wiki/%5BHarbor-User-Case%5D-(Chinese-Version)--%E4%BD%BF%E7%94%A8Harbor-Auzre-IOT-Edge%E6%9E%84%E5%BB%BA%E6%99%BA%E8%83%BD%E8%BE%B9%E7%95%8C(1))
-* [Harbor practice on the PaaS platform of JiangSu China Mobile (Chinese-Version)](https://zhuguihua.github.io/2017/11/13/Harbor%E5%9C%A8%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8PaaS%E5%B9%B3%E5%8F%B0%E4%B8%AD%E7%9A%84%E5%AE%9E%E8%B7%B5/)
+* [Harbor+Auzre IOT Edge (Chinese)](https://github.com/vmware/harbor/wiki/%5BHarbor-User-Case%5D-(Chinese-Version)--%E4%BD%BF%E7%94%A8Harbor-Auzre-IOT-Edge%E6%9E%84%E5%BB%BA%E6%99%BA%E8%83%BD%E8%BE%B9%E7%95%8C(1))
+* [Harbor practice on the PaaS platform of JiangSu China Mobile (Chinese)](https://zhuguihua.github.io/2017/11/13/Harbor%E5%9C%A8%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8PaaS%E5%B9%B3%E5%8F%B0%E4%B8%AD%E7%9A%84%E5%AE%9E%E8%B7%B5/)
 
 ## Articles
 * [Harbor Delivers a Trusted Cloud Native Registry](https://blogs.vmware.com/cloudnative/2018/06/14/harbor-delivers-a-trusted-cloud-native-registry/)

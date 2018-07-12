@@ -19,6 +19,6 @@ Welcome to the Wiki homepage of Project Harbor!
 ## Scheduled Conf Calls
 |      Scheduled Time    |   Speakers   |  Attendees   |     Conf Recording   |                 Main Topic              |  Followup  |
 |------------------------|--------------|--------------|----------------------|-----------------------------------------|-----------|
-| 2018/06/20 20:30-21:00 |   Lin@基分    | 6 |[Recording](https://VMware.zoom.us/recording/share/FHRk_lYCD0zk4vL7LXtD1OpMaOMHFVFk-bUsGgr-adewIumekTziMw )                | Review incubating project 'Nowa'        |[Followups](https://github.com/vmware/harbor/wiki/Project-page-for-incubating-project-'Nuwa')|
-| 2018/06/27 21:00-21:30 |  孔矾建@360   | 12 |[Recording](https://VMware.zoom.us/recording/share/n6Rj3klndmlMjxtkqXReIqExJJ-R5ACX3L4VLJXFhxWwIumekTziMw)            |Introduce and demo image build history feature|[Followups](https://github.com/vmware/harbor/wiki/Followup-steps-for-feature-'image-build-history'-developed-by-360-team)|
+| 2018/06/20 20:30-21:00 |   [@statemood](https://github.com/statemood)    | 6 |[Recording](https://VMware.zoom.us/recording/share/FHRk_lYCD0zk4vL7LXtD1OpMaOMHFVFk-bUsGgr-adewIumekTziMw )                | Review incubating project 'Nowa'        |[Followups](https://github.com/vmware/harbor/wiki/Project-page-for-incubating-project-'Nuwa')|
+| 2018/06/27 21:00-21:30 |  [@kofj](https://github.com/kofj)   | 12 |[Recording](https://VMware.zoom.us/recording/share/n6Rj3klndmlMjxtkqXReIqExJJ-R5ACX3L4VLJXFhxWwIumekTziMw)            |Introduce and demo image build history feature|[Followups](https://github.com/vmware/harbor/wiki/Followup-steps-for-feature-'image-build-history'-developed-by-360-team)|
 |  PLANNING| | | | ||

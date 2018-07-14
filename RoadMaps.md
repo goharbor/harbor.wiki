@@ -21,3 +21,13 @@
   * Deployment of Harbor on K8s via Helm
 * **PKS / Tile**
   * Support for HA via BOSH Tile
+
+### V1.7.0 (Plan)
+* Project-level quotas
+* Lifecycle support of Harbor on K8s
+* Image proxy’ing
+* Full support for Windows container images
+* Monitoring
+* Pull-based replication
+* Improved logging
+* Upgrades / rollbacks

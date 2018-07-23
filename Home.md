@@ -20,6 +20,10 @@ Welcome to the Wiki homepage of Project Harbor!
 ## Scheduled Conf Calls
 ### Forthcoming call
 
+|      Scheduled Time    |   Speakers   |    Main Topic     |
+|------------------------|--------------|-------------------|
+| 2018/08/01 | @harbor team|||Monthly regular meeting, harbor latest updates, answer questions, collect and discuss potential meetings|
+
 ### Planned and passed calls
 
 More details of the conference call, please see [Planned and passed calls](https://github.com/vmware/harbor/wiki/Community-Conference-Calls)

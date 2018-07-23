@@ -22,4 +22,4 @@ Welcome to the Wiki homepage of Project Harbor!
 
 ### Planned and passed calls
 
-More details of the conference call, please see [https://github.com/vmware/harbor/wiki/Community-Conference-Calls](Planned and passed calls)
+More details of the conference call, please see [Planned and passed calls](https://github.com/vmware/harbor/wiki/Community-Conference-Calls)

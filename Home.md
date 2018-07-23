@@ -22,7 +22,7 @@ Welcome to the Wiki homepage of Project Harbor!
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |
 |------------------------|--------------|-------------------|
-| 2018/08/01 | @harbor team|||Monthly regular meeting, harbor latest updates, answer questions, collect and discuss potential meetings|
+| 2018/08/01 21:00-22:00 | @harbor team|Monthly regular meeting, harbor latest updates, answer questions, collect and discuss potential meetings|
 
 ### Planned and passed calls
 

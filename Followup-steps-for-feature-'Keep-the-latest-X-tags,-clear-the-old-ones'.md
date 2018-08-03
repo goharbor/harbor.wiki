@@ -4,3 +4,5 @@ Here are followup steps for feature **'Keep the latest X tags, clear the old one
 * Open source the project 
 * Investigate if the project can be integrated with Harbor as an external supporting system
 * Discuss with [@nlowe](https://github.com/nlowe) and his team to confirm if it can be implemented as a native feature of Harbor
+
+Work is tracked by the issue: [#5420](https://github.com/vmware/harbor/issues/5420)

@@ -31,7 +31,7 @@ We show up at these [events](https://github.com/vmware/harbor/wiki/Community-Eve
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |
 |------------------------|--------------|-------------------|
-| 2018/08/08 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time) | @harbor team|Monthly regular meeting, harbor latest updates, answer questions, collect and discuss potential requirements/use cases|
+| 2018/08/08 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time) | @harbor team|Regular meeting: harbor latest updates, answer questions, collect and discuss potential requirements/use cases|
 
 ### Planned and passed calls
 

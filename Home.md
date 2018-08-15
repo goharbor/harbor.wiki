@@ -7,10 +7,6 @@ Welcome to the Wiki homepage of Project Harbor!
 
 [Architecture Overview of Harbor](https://github.com/vmware/harbor/wiki/Architecture-Overview-of-Harbor)
 
-[Harbor Introduction [en]](https://onevmw-my.sharepoint.com/:b:/g/personal/szou_vmware_com/EY0Xwf596fRPuo7ni-R6PUMBwXXcuKwliEvyK8Sdken-NQ?e=PVLRzY)
-
-[Harbor Introduction [ch]](https://onevmw-my.sharepoint.com/:b:/g/personal/szou_vmware_com/EUz58ip5DThFrQ2xbfWDus8BOQjQ1INCl8RY2Vc48Ke00g?e=n7jPA0)
-
 ## FAQs
 [Harbor FAQs](https://github.com/vmware/harbor/wiki/Harbor-FAQs)
 

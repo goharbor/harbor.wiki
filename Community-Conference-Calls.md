@@ -4,7 +4,7 @@ We set up conference calls monthly to listen to the voices from the Harbor commu
 |      Scheduled Time    |   Speakers   |  Attendees   |     Conf Recording   |                 Main Topic              |  Followup  |
 |------------------------|--------------|--------------|----------------------|-----------------------------------------|-----------|
 | 2018/09/05 | [@mushixun](https://github.com/mushixun)| | | Introduction of feature: Registry operation analysis| |
-| 2018/08/29 | [n/a] |||Distribute images via decentralized P2P network||
+| 2018/08/29 | [@yangjunsss](https://github.com/yangjunsss) |||Distribute images via decentralized P2P network||
 | **2018/08/22 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)**| [@moooofly](https://github.com/moooofly) | | |go-cli for harbor introduction and discussion||
 | 2018/08/08 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)| @harbor team| 22 | Not Recorded |Regular meeting: Updates of Harbor donating to CNCF, GitHub repo movement progress, Harbor project updates| n/a |
 |  2018/07/18 06:00-07:00 AM(PDT)| [@nlowe](https://github.com/nlowe)|7 |[Recording](https://VMware.zoom.us/recording/share/tg_0Z1WHJWDSt7v5qE7HSSJuL2eGKurA7lI1LmtupSmwIumekTziMw ) | Discuss the feature 'Keep the latest X tags, clear the old ones'|[Followups](https://github.com/vmware/harbor/wiki/Followup-steps-for-feature-'Keep-the-latest-X-tags,-clear-the-old-ones')|

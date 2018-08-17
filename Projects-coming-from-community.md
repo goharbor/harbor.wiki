@@ -10,5 +10,6 @@ The projects (/features) listed in this page are contributed by the Harbor commu
 | 6 | Harbor+Dragonfly | n/a | [#5308](https://github.com/vmware/harbor/issues/5308) | [@steven-zou#vmware](https://github.com/steven-zou)&[@lowzj#alibaba](https://github.com/lowzj) | | |
 | 7 | Octopus | [Octopus](https://github.com/steven-zou/topological-replication) | n/a | [@steven-zou#vmware](https://github.com/steven-zou) | | |
 | 8 | chameleon | [chameleon](https://github.com/steven-zou/registry-factory) | n/a | [@steven-zou#vmware](https://github.com/steven-zou) | | |
-| 9 |||||||
+| 9 | Registry operation analysis | n/a |[#5519](https://github.com/goharbor/harbor/issues/5519)|[@mushixun](https://github.com/mushixun)|||
+| 10|||||||
 

@@ -31,7 +31,7 @@ We show up at these [events](https://github.com/vmware/harbor/wiki/Community-Eve
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |  zoom link  |
 |------------------------|--------------|-------------------|-------------|
-| 2018/08/22 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time) | [@moooofly](https://github.com/moooofly)|Topic: harbor latest updates; harbor go CLI community project introduction| https://zoom.us/j/491173185 |
+| 2018/08/22 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time) | [@moooofly](https://github.com/moooofly)|Topic: harbor go CLI community project introduction; Harbor V1.6.0 early preview (part1)| https://zoom.us/j/491173185 |
 
 ### Planned and passed calls
 

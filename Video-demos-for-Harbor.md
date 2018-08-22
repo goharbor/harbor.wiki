@@ -2,6 +2,8 @@ Demos for Harbor:
 
 |     Topic      |  Youtube            |   Tecent Video    | Target Version    |
 |----------------|---------------------|-------------------|-------------------|
+| Work with Helm CLI | [youtube](https://youtu.be/aR97-g0YrA8)| TBD | V1.6.0 |
+| Manage your charts with Harbor | [youtube](https://youtu.be/9ZQ1Vwgfgfg) | TBD | V1.6.0|
 |**Content Trust**|[youtube](https://www.youtube.com/watch?v=pPklSTJZY2E) | [Tencent Video](https://v.qq.com/x/page/n0553fzzrnf.html)| V 1.2 |
 |**Role Based Access Control**| [youtube](https://www.youtube.com/watch?v=2ZIu9XTvsC0)| [Tencent Video](https://v.qq.com/x/page/l0553yw19ek.html)| V 1.2 |
 |**Vulnerability Scanning**|[youtube](https://www.youtube.com/watch?v=K4tJ6B2cGR4)| [Tencent Video](https://v.qq.com/x/page/s0553k9692d.html)| V 1.2 |

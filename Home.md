@@ -34,7 +34,7 @@ See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |  zoom link  |
 |------------------------|--------------|-------------------|-------------|
-| **2018/08/29 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)** | [@ywk253100](https://github.com/ywk253100), [@stonezdj](https://github.com/stonezdj) |Harbor V1.6 early preview (Part 2): LDAP group and replication label filter| https://zoom.us/j/491173185 |
+| **2018/09/05 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)** | [@ywk253100](https://github.com/ywk253100), [@stonezdj](https://github.com/stonezdj) |Harbor V1.6 early preview (Part 2): LDAP group and replication label filter| https://zoom.us/j/491173185 |
 
 ### Planned and passed calls
 

@@ -7,6 +7,8 @@ Welcome to the Wiki homepage of Project Harbor!
 
 [Architecture Overview of Harbor](https://github.com/vmware/harbor/wiki/Architecture-Overview-of-Harbor)
 
+[Harbor Introduction](https://github.com/goharbor/community/blob/master/presentations/introduction/secure%2Breliable%2Bcontrolable%2Bimagemange.pdf.zip)
+
 ## FAQs
 [Harbor FAQs](https://github.com/vmware/harbor/wiki/Harbor-FAQs)
 

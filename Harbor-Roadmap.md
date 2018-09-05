@@ -1,43 +1,26 @@
 ### V1.8.0 (Plan)
-* Caching of upstream repos
-* Image scanning improvements
-* Update/rollback of upstream cache
-* Clustering – local and remote
-* Increase scalability
-* Improved RBAC
-* Improved multi-tenancy
+TBD
 
-### V1.7.0 (Plan)
-* Project-level quotas
-* Lifecycle support of Harbor on K8s
-* Image proxy’ing
-* Full support for Windows container images
-* Monitoring
-* Pull-based replication
-* Improved logging
-* Upgrades / rollbacks
-
-### V1.6.0 (Plan to release in Sept.)
-* **Authentication**
-  * Association of roles with LDAP groups
-  * Association of roles with UAA groups
-* **System**
-  * Replication based on labels
-  * Fully supporting PgSQL
-  * Helm Charts as the first-class citizen
-  * Deployment of Harbor on K8s via Helm
-* **PKS / Tile**
-  * Support for HA via BOSH Tile
-
-### V1.5.0 (Released in May)
-* ** System**
-  * Scheduling and wildcard support for replication
-  * Read-only mode for registry operations
-  * Support for labels on images and repos
-  * Filtering via labels
-* **User Interface**
-  * Batch operations on projects, repositories and users
-  * Repository card view
-* **PKS / TIle**
-  * New release via BOSH tile
-
+### V1.7.0 
+* Helm chart HA deployment
+* Chart repo UE enhancement
+* "Content trust" for Chart repo
+* Garbage collection 
+* Support Markdown in repo description
+* Bump up clarity in UI code
+* Host UI code in "harbor-portal" container
+* Rework Admin sever and config management
+* Refactor go code according to convention
+* Display build history
+* Support retag 
+* Build Swagger into Harbor UI
+* CI work post CNCF donation
+Opportunistic items:
+* Assign role to UAA group
+* Chart replication
+* Add Project description
+* Support Data migration when DB is host on remote host.
+* Combine tags of same image on UI
+* Avoid confusion in image vuln summary page.
+* Rework prepare process of docker-compose deployment
+* Event framework to record audit logs	

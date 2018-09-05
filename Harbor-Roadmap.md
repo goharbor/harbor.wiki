@@ -11,17 +11,18 @@ TBD
 * [Host UI code in "harbor-portal" container](https://github.com/goharbor/harbor/issues/5732)
 * [Rework Admin sever and config management](https://github.com/goharbor/harbor/issues/5808)
 * [Refactor go code according to convention](https://github.com/goharbor/harbor/issues/5819)
-* Display build history
-* Support retag 
-* Build Swagger into Harbor UI
+* [Display build history](https://github.com/goharbor/harbor/pull/5371)
+* [Support image retag](https://github.com/goharbor/harbor/issues/5778)
+* [Build Swagger into Harbor UI](https://github.com/goharbor/harbor/issues/3656)
 * CI work post CNCF donation
 
 **Opportunistic items:**
-* Assign role to UAA group
+* [Assign role to UAA group](https://github.com/goharbor/harbor/issues/5809)
 * Chart replication
-* Add Project description
-* Support Data migration when DB is host on remote host.
-* Combine tags of same image on UI
-* Avoid confusion in image vuln summary page.
+* [Add Project description](https://github.com/goharbor/harbor/issues/5037)
+* [Support Data migration when DB is host on remote host](https://github.com/goharbor/harbor/issues/4878)
+* [Combine tags of same image on UI](https://github.com/goharbor/harbor/issues/4868)
+* [Avoid confusion in image vuln summary page.](https://github.com/goharbor/harbor/issues/4567)
 * Rework prepare process of docker-compose deployment
+* [Data Access Layer rework](https://github.com/goharbor/harbor/issues/5810)
 * Event framework to record audit logs	

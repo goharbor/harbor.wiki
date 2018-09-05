@@ -36,10 +36,7 @@ See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |  zoom link  |
 |------------------------|--------------|-------------------|-------------|
-| **2018/09/05 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)** | [@ywk253100](https://github.com/ywk253100), [@stonezdj](https://github.com/stonezdj) |* Harbor V1.6 early preview (Part 2): LDAP group and replication label filter| https://zoom.us/j/491173185 * If hide the top repositories list as default [5 min]
-	* Any other opinions about the DB migration (to one unified PostgreSQL) [10 min]
-	* Tag new image on the portal [10 min]
- |
+| **2018/09/05 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)** | [@ywk253100](https://github.com/ywk253100), [@stonezdj](https://github.com/stonezdj) |* Harbor V1.6 early preview (Part 2): LDAP group and replication label filter| https://zoom.us/j/491173185 * If hide the top repositories list as default [5 min] * Any other opinions about the DB migration (to one unified PostgreSQL) [10 min] * Tag new image on the portal [10 min] |
 
 ### Planned and passed calls
 

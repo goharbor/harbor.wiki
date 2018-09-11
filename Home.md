@@ -3,11 +3,13 @@ Welcome to the Wiki homepage of Project Harbor!
 # Table of Content
 
 ## Overview
-[Harbor Roadmap](https://github.com/goharbor/harbor/blob/master/ROADMAP.md)
-
 [Architecture Overview of Harbor](https://github.com/vmware/harbor/wiki/Architecture-Overview-of-Harbor)
 
 [Harbor Introduction](https://github.com/goharbor/community/blob/master/presentations/introduction/secure%2Breliable%2Bcontrolable%2Bimagemange.pdf.zip)
+
+## Roadmap
+[Overall] (https://github.com/goharbor/harbor/blob/master/ROADMAP.md)
+[Release Plans]((https://github.com/goharbor/harbor/blob/master/ROADMAP.md))
 
 ## FAQs
 [Harbor FAQs](https://github.com/vmware/harbor/wiki/Harbor-FAQs)

@@ -36,7 +36,7 @@ See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |  zoom link  |
 |------------------------|--------------|-------------------|-------------|
-| **2018/09/12 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)** | [@reasonerjt](https://github.com/reasonerjt) |Harbor V1.7.0 paln items go through| https://zoom.us/j/491173185 | 
+| **2018/09/13 Thursday 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)** <rescheudled>| [@reasonerjt](https://github.com/reasonerjt) |Harbor V1.7.0 plan items go through| https://zoom.us/j/491173185 | 
 
 ### Planning and archived calls
 

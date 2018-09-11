@@ -8,8 +8,8 @@ Welcome to the Wiki homepage of Project Harbor!
 [Harbor Introduction](https://github.com/goharbor/community/blob/master/presentations/introduction/secure%2Breliable%2Bcontrolable%2Bimagemange.pdf.zip)
 
 ## Roadmap
-[Overall] (https://github.com/goharbor/harbor/blob/master/ROADMAP.md)
-[Release Plans](https://github.com/goharbor/harbor/wiki/Harbor-Roadmap)
+* [Overall](https://github.com/goharbor/harbor/blob/master/ROADMAP.md)
+* [Release Plans](https://github.com/goharbor/harbor/wiki/Harbor-Roadmap)
 
 ## FAQs
 [Harbor FAQs](https://github.com/vmware/harbor/wiki/Harbor-FAQs)

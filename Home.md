@@ -3,7 +3,7 @@ Welcome to the Wiki homepage of Project Harbor!
 # Table of Content
 
 ## Overview
-[Harbor Roadmap](https://github.com/vmware/harbor/wiki/Harbor-Roadmap)
+[Harbor Roadmap](https://github.com/goharbor/harbor/blob/master/ROADMAP.md)
 
 [Architecture Overview of Harbor](https://github.com/vmware/harbor/wiki/Architecture-Overview-of-Harbor)
 

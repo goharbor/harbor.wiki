@@ -48,6 +48,10 @@ There are many Harbor administrator using LDAP to authenticate Harbor user,  but
  Administrator can add user member or group member, the group member can be imported from LDAP server by group DN. the LDAP user in this group can have the group's role.
 * Define harbor admin group DN:
  After define the harbor group admin, all LDAP user in this group have harbor administrator privileges.
+
+### Benefits to users
+Simplify the Harbor user privilege management with LDAP group.
+
 ## Replicate images with label filters
 
 ## Migrate multiple database to one unified PostgreSQL database

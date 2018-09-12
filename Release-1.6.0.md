@@ -41,7 +41,7 @@ Cover both image management and helm chart management with one unified powerful 
 ## LDAP group supporting
 ### Motivations
 
-There are many users using LDAP to manage username and password of Harbor,  but Harbor administrators need to assign role to each users,  and harbor administrators themselves should also be  a group. it is not feasible to assign role for each person in a large organization.
+There are many Harbor administrator using LDAP to authenticate Harbor user,  but Harbor administrators need to assign role to each users,  and harbor administrators themselves should also be  a group. it is not feasible to assign role for each person in a large organization.
 
 ### Main features
 * Assign role to LDAP group:

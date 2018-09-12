@@ -57,7 +57,7 @@ Simplify the Harbor user privilege management with LDAP group.
 ## Migrate multiple database to one unified PostgreSQL database
 
 ### Motivations
-In the previous releases, there are two or three database instances running into one Harbor node, which are Maria/Mysql and Postgresql. Obviously, it costs double/triple effort to maintain two/three types databases. Merge multiple databases into a single database, making it far easier to keep things straight and make it possible to enable HA solution for the future Helm Chart release.
+In the previous releases, there are two or three database instances running into one Harbor node, which are Maria/Mysql and Postgresql. Obviously, it costs double/triple effort to maintain two/three types of databases. Merge multiple databases into a single database, making it far easier to keep things straight and make it possible to enable HA solution for the future Helm Chart release.
 
 ### Main features
 * Migrate Harbor DB to Postgresql

@@ -53,6 +53,12 @@ There are many Harbor administrator using LDAP to authenticate Harbor user,  but
 Simplify the Harbor user privilege management with LDAP group.
 
 ## Replicate images with label filters
+### Motivations
+Two replication filters(repository name filter and repository tag filter) have been introduced in the previous version of Harbor, they both need the filter pattern can match all the images which should be replicated. Sometimes this is difficult or even impossible. By label filter, Users can add any label to the images without changing the name of them.
+### Main features
+Users replicate images by adding labels to them and creating a new rule with the label filter.
+### Benefits to users
+The label filter provides a flexible way to replicate images.
 
 ## Migrate multiple database to one unified PostgreSQL database
 

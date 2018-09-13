@@ -8,7 +8,6 @@
 * [Garbage collection](https://github.com/goharbor/harbor/issues/4949)
 * [CI work post CNCF donation](https://github.com/goharbor/harbor/issues/5855)
 * [Support Markdown in repo description](https://github.com/goharbor/harbor/issues/778)
-
 * [Bump up clarity in UI code](https://github.com/goharbor/harbor/issues/5696)
 * [Host UI code in "harbor-portal" container](https://github.com/goharbor/harbor/issues/5732)
 * [Rework Admin sever and config management](https://github.com/goharbor/harbor/issues/5808)

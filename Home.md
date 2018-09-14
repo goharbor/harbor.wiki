@@ -39,7 +39,7 @@ See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-
 
 |      Scheduled Time    |   Speakers   |    Main Topic     |  zoom link  |
 |------------------------|--------------|-------------------|-------------|
-| [rescheduled] **2018/09/13 Thursday 06:00-07:00 AM(PDT)/21:00-22:00 (Beijing time)**| [@reasonerjt](https://github.com/reasonerjt) |Harbor V1.7.0 plan items go through| https://zoom.us/j/491173185 | 
+| **2018/09/26 06:00-07:00 AM(PDT)/21:00-22:00 Beijing Time** | [@steven-zou](https://github.com/steven-zou) |KubeCon event related and goverance model workflow introduction|https://zoom.us/j/491173185|
 
 ### Planning and archived calls
 

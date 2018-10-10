@@ -49,10 +49,14 @@ Make sure you have a /data directory and follow the step in [enable https](https
 
 ## API
 1> How to access the APIs of the Docker registry?  
-[**A**] First you need to request a token:
-`curl -i -k -u admin:Harbor12345 https://10.192.212.107/service/token?service=harbor-registry\&scope=repository:library/mysql/5.6.35:pull,push`
+[**A**] First you need to request a token:  
+```
+curl -i -k -u admin:Harbor12345 https://10.192.212.107/service/token?service=harbor-registry\&scope=repository:library/mysql/5.6.35:pull,push
+```
 
-Then you can use the token to issue registry API:
-`curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlongtokenxxxxx“ -X GET https://10.192.212.107/v2/library/mysql/5.6.35/manifests/latest`
+Then you can use the token to issue registry API:  
+```
+curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlongtokenxxxxx“ -X GET https://10.192.212.107/v2/library/mysql/5.6.35/manifests/latest
+```
 
-Refer to the guide https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md about the detail of the token.
+About the detail of the token, please refer to the guide https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.

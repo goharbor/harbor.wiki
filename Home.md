@@ -34,14 +34,3 @@ See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-
 ## Articles
 * [Harbor Delivers a Trusted Cloud Native Registry](https://blogs.vmware.com/cloudnative/2018/06/14/harbor-delivers-a-trusted-cloud-native-registry/)
 * [Harbor Source Code Interpretation (lang: zh)](https://jeremy-xu.oschina.io/2018/09/harbor%E6%BA%90%E7%A0%81%E8%A7%A3%E8%AF%BB/)
-
-## Scheduled Conf Calls
-### Forthcoming call
-
-|      Scheduled Time    |   Speakers   |    Main Topic     |  zoom link  |
-|------------------------|--------------|-------------------|-------------|
-| **2018/10/10 06:00-07:00 AM(PDT)/21:00-22:00 Beijing Time** | [@steven-zou](https://github.com/steven-zou) |KubeCon event related and governance model workflow introduction|https://zoom.us/j/734959521|
-
-### Planning and archived calls
-
-More details of the conference call, please see [Planning and archived calls](https://github.com/vmware/harbor/wiki/Community-Conference-Calls)

@@ -36,6 +36,7 @@ Make sure you have a /data directory and follow the step in [enable https](https
 [**A**] Please refer to issue [3446](https://github.com/vmware/harbor/issues/3446).
 
 3>Can harbor send webhook notification like https://docs.docker.com/docker-hub/webhooks/ showing?
+
 [**A**] No, Harbor does not support webhook notification of registry yet.
 
 ## Vulnerability scan

@@ -1,6 +1,6 @@
 Demos for Harbor:
 
-|     Topic      |  Youtube            |   Tecent Video    | Target Version    |
+|     Topic      |  URL1           |   URL2    | Harbor Version    |
 |----------------|---------------------|-------------------|-------------------|
 | **Manage Helm charts with Harbor** | [youtube](https://youtu.be/XSszSd-TTCQ) | [youku](http://v.youku.com/v_show/id_XMzgyMTc4MjYwNA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |
 | **Replicate images with label filter** | [youtube](https://youtu.be/mIdiXNnLq8Y) |[youku](http://v.youku.com/v_show/id_XMzgyMDg0MTM4NA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |

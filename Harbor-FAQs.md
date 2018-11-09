@@ -63,3 +63,14 @@ curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlo
 ```
 
 About the detail of the token, please refer to the guide https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.
+
+## LDAP
+1> When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to allow only user in a group can login?
+
+[**A**] You can add LDAP filter like that:
+
+`
+(&(objectclass=person)(memberof=CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com))
+`
+
+The `CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com` is the LDAP group DN, then only LDAP user in group harbor_users can login.

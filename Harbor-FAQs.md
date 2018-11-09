@@ -65,7 +65,7 @@ curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlo
 About the detail of the token, please refer to the guide https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.
 
 ## LDAP
-1> When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to allow only user in a group can login?
+1> When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?
 
 [**A**] You can add LDAP filter like that:
 

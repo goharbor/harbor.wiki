@@ -15,6 +15,7 @@ Welcome to the Wiki homepage of Project Harbor!
 [Harbor FAQs](https://github.com/vmware/harbor/wiki/Harbor-FAQs)
 
 ## Releases:
+* [Release 1.7.0](https://github.com/goharbor/harbor/wiki/Release-1.7.0)
 * [Release 1.6.0](https://github.com/goharbor/harbor/wiki/Release-1.6.0)
 * [Release 1.5.1](https://github.com/vmware/harbor/wiki/Release-1.5.1)
 

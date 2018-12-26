@@ -15,6 +15,7 @@
 * Replication enhancement:
   * Replicate to/from non-Harbor registries.
   * Helm Chart replication
+* Regular upgrades: Registry to 2.7.0, golang to 1.11/1.12
 
 ## V1.7.0 
 **"P0" items:**

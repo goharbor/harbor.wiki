@@ -1,5 +1,19 @@
-## V1.8.0 (Plan)
-### TBD
+## V1.8.0 
+**"P0" items:**
+* [Robot account](https://github.com/goharbor/harbor/issues/6565)
+* [Health check API]https://github.com/goharbor/harbor/issues/6554)
+* [New master role](https://github.com/goharbor/harbor/issues/6636)
+* [Build Swagger into UI Portal](https://github.com/goharbor/harbor/issues/6163)
+* [Harbor chart enhancement]:TODO
+* [UI support for CRON schedule task]:TODO
+* [Rework Admin sever and config management](https://github.com/goharbor/harbor/issues/5808)
+* [Rework "prepare" script](https://github.com/goharbor/harbor/issues/5860)
+**Opportunistic items:**
+* [OIDC support](https://github.com/goharbor/harbor/issues/6616)
+* [Content trust for chart repo](https://github.com/goharbor/harbor/issues/6593)
+* Replication enhancement:
+  * Replicate to/from non-Harbor registries.
+  * Helm Chart replication
 
 ## V1.7.0 
 **"P0" items:**

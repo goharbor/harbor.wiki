@@ -8,6 +8,7 @@
 * UI support for CRON schedule task
 * [Rework Admin sever and config management](https://github.com/goharbor/harbor/issues/5808)
 * [Rework "prepare" script](https://github.com/goharbor/harbor/issues/5860)
+
 **Opportunistic items:**
 * [OIDC support](https://github.com/goharbor/harbor/issues/6616)
 * [Content trust for chart repo](https://github.com/goharbor/harbor/issues/6593)

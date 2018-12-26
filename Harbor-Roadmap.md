@@ -1,7 +1,7 @@
 ## V1.8.0 
 **"P0" items:**
 * [Robot account](https://github.com/goharbor/harbor/issues/6565)
-* [Health check API]https://github.com/goharbor/harbor/issues/6554)
+* [Health check API](https://github.com/goharbor/harbor/issues/6554)
 * [New master role](https://github.com/goharbor/harbor/issues/6636)
 * [Build Swagger into UI Portal](https://github.com/goharbor/harbor/issues/6163)
 * [Harbor chart enhancement]:TODO

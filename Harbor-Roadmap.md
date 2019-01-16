@@ -1,5 +1,6 @@
 ## V1.8.0 
 **Target date: 24th April**
+
 **"P0" items:**
 * [Robot account](https://github.com/goharbor/harbor/issues/6565)
 * [Health check API](https://github.com/goharbor/harbor/issues/6554)

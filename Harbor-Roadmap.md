@@ -7,14 +7,14 @@
 * [New master role](https://github.com/goharbor/harbor/issues/6636)
 * [Build Swagger into UI Portal](https://github.com/goharbor/harbor/issues/6163)
 * Harbor chart enhancement
-* UI support for CRON schedule task
+* [UI support for CRON schedule task](https://github.com/goharbor/community/blob/master/proposals/cron_scheduler_proposal.md)
 * [Rework Admin sever and config management](https://github.com/goharbor/harbor/issues/5808)
 * [Rework "prepare" script](https://github.com/goharbor/harbor/issues/5860)
 
 **Opportunistic items:**
 * [OIDC support](https://github.com/goharbor/harbor/issues/6616)
 * [Content trust for chart repo](https://github.com/goharbor/harbor/issues/6593)
-* Replication enhancement:
+* [Replication enhancement](https://github.com/goharbor/community/blob/master/proposals/Content-Replication-ng.md):
   * Replicate to/from non-Harbor registries.
   * Helm Chart replication
 * Regular upgrades: Registry to 2.7.0, golang to 1.11/1.12

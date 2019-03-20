@@ -1,3 +1,5 @@
+# DEPRECATED, please see https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md for updated information
+
 We set up conference calls monthly to listen to the voices from the Harbor community and also collect related requirements/use cases from our users. There might be a weekly meeting by demand.
 
 
@@ -16,7 +18,6 @@ We set up conference calls monthly to listen to the voices from the Harbor commu
 | 2018/06/27 06:00-06:30 AM(PDT) |  [@kofj](https://github.com/kofj)   | 12 |[Recording](https://VMware.zoom.us/recording/share/n6Rj3klndmlMjxtkqXReIqExJJ-R5ACX3L4VLJXFhxWwIumekTziMw)|Introduce and demo image build history feature|[Followups](https://github.com/vmware/harbor/wiki/Followup-steps-for-feature-'image-build-history'-developed-by-360-team)| 
 | 2018/06/20 05:30-06:00 AM(PDT) |   [@statemood](https://github.com/statemood)    | 6 |[Recording](https://VMware.zoom.us/recording/share/FHRk_lYCD0zk4vL7LXtD1OpMaOMHFVFk-bUsGgr-adewIumekTziMw )| Review incubating project 'Nowa'        |[Followups](https://github.com/vmware/harbor/wiki/Project-page-for-incubating-project-'Nuwa')|            
         
-
 
 
 

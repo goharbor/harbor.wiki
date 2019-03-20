@@ -2,7 +2,10 @@ Demos for Harbor:
 
 |     Topic      |  URL1           |   URL2    | Harbor Version    |
 |----------------|---------------------|-------------------|-------------------|
-| **Intro to Harbor** | [youtube](https://youtu.be/Rs3zByxI8aY) | | V1.6.0 |
+| **Intro to Harbor** (KubeCon NA 2018) | [youtube](https://youtu.be/RZQVBWwGa2s) | | V1.6.0 |
+| **Deep Dive: Harbor** (KubeCon NA 2018) | [youtube](https://youtu.be/OKj1XxtsTCo) | | V1.6.0 |
+| **Fly Your Containerized Environments by Joint Work of Harbor and Dragonfly** (KubeCon NA 2018) | [youtube](https://youtu.be/kskWZsf_7oE) | | V1.6.0 |
+| **Intro to Harbor** (CNCF Webinar) | [youtube](https://youtu.be/Rs3zByxI8aY) | | V1.6.0 |
 | **Manage Helm charts with Harbor** | [youtube](https://youtu.be/XSszSd-TTCQ) | [youku](http://v.youku.com/v_show/id_XMzgyMTc4MjYwNA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |
 | **Replicate images with label filter** | [youtube](https://youtu.be/mIdiXNnLq8Y) |[youku](http://v.youku.com/v_show/id_XMzgyMDg0MTM4NA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |
 | **LDAP group supporting** | [youtube](https://youtu.be/DcArQEFgk5s) | [youku](http://v.youku.com/v_show/id_XMzgyMTgwNjYwNA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |

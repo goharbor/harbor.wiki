@@ -22,6 +22,9 @@ Welcome to the Wiki homepage of Project Harbor!
 ## Community Projects:
 [Projects](https://github.com/vmware/harbor/wiki/Projects-coming-from-community) contributed by Harbor community, which are related to Harbor, Image management, and containers.
 
+## Community Meetings
+Every two weeks, at two different times to cover more time zones. See more info in the [community repo](https://github.com/goharbor/community).
+
 ## Community Events
 We show up at these [events](https://github.com/vmware/harbor/wiki/Community-Events).
 

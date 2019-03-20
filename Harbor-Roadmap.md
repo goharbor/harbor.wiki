@@ -6,7 +6,7 @@
 * [Health check API](https://github.com/goharbor/harbor/issues/6554)
 * [New master role](https://github.com/goharbor/harbor/issues/6636)
 * [Build Swagger into UI Portal](https://github.com/goharbor/harbor/issues/6163)
-* Harbor chart enhancement
+* [Harbor chart enhancement](https://github.com/goharbor/harbor-helm/issues?q=is%3Aissue+is%3Aopen+label%3Atarget%2F1.8.0)
 * [UI support for CRON schedule task](https://github.com/goharbor/community/blob/master/proposals/cron_scheduler_proposal.md)
 * [Rework Admin sever and config management](https://github.com/goharbor/harbor/issues/5808)
 * [Rework "prepare" script](https://github.com/goharbor/harbor/issues/5860)

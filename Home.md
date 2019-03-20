@@ -29,7 +29,7 @@ We show up at these [events](https://github.com/vmware/harbor/wiki/Community-Eve
 See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-Harbor).
 
 ## Use cases:
-* [Harbor+Azure IOT Edge (Chinese)](https://github.com/goharbor/harbor/wiki/%5BHarbor-User-Case%5D-(Chinese-Version)--使用Harbor-Auzre-IOT-Edge构建智能边界)
+* [Harbor+Azure IOT Edge (Chinese)](https://github.com/goharbor/harbor/wiki/%5BHarbor-User-Case%5D-(Chinese-Version)--使用Harbor-Azure-IOT-Edge构建智能边界)
 * [Harbor practice on the PaaS platform of JiangSu China Mobile (Chinese)](https://zhuguihua.github.io/2017/11/13/Harbor%E5%9C%A8%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8PaaS%E5%B9%B3%E5%8F%B0%E4%B8%AD%E7%9A%84%E5%AE%9E%E8%B7%B5/)
 
 ## Articles

@@ -1,3 +1,5 @@
+Please view this with Chrome or FireFox, Safari does not work with the `webp` images.
+
 作者: [Steven Lian](https://github.com/kingliantop)
 
 在之前的文章中，我介绍了如何使用Azure Container Registry， IOT Edge， IOT Hub来构建智能边界：

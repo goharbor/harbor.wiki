@@ -2,6 +2,8 @@ Demos for Harbor:
 
 |     Topic      |  URL1           |   URL2    | Harbor Version    |
 |----------------|---------------------|-------------------|-------------------|
+
+| **Intro to Harbor** | [youtube](https://youtu.be/Rs3zByxI8aY) | | V1.6.0 |
 | **Manage Helm charts with Harbor** | [youtube](https://youtu.be/XSszSd-TTCQ) | [youku](http://v.youku.com/v_show/id_XMzgyMTc4MjYwNA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |
 | **Replicate images with label filter** | [youtube](https://youtu.be/mIdiXNnLq8Y) |[youku](http://v.youku.com/v_show/id_XMzgyMDg0MTM4NA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |
 | **LDAP group supporting** | [youtube](https://youtu.be/DcArQEFgk5s) | [youku](http://v.youku.com/v_show/id_XMzgyMTgwNjYwNA==.html?spm=a2h3j.8428770.3416059.1) | V1.6.0 |

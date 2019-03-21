@@ -1,5 +1,5 @@
 ## V1.8.0 
-**Target date: 24th April**
+**Target date: 20th of May**
 
 **"P0" items:**
 * [Robot account](https://github.com/goharbor/harbor/issues/6565)

@@ -16,3 +16,6 @@ Demos for Harbor:
 | Vulnerability Scanning |[youtube](https://www.youtube.com/watch?v=K4tJ6B2cGR4)| [Tencent Video](https://v.qq.com/x/page/s0553k9692d.html)| V 1.2 |
 | Image Replication | [youtube](https://www.youtube.com/watch?v=1NPlzrm5ozE) | [Tencent Video](https://v.qq.com/x/page/a0553wc7fs9.html) | V 1.2 |
 | VMworld 2017 | [youtube](https://www.youtube.com/watch?v=tI5xMe24fJ4)| n/a | V 1.2 |
+
+
+[Video demo playlist on Youtube](https://www.youtube.com/playlist?list=PLgInP-D86bCxyIEeRypVC2EDzx2hoph5a)

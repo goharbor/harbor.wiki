@@ -2,8 +2,8 @@ Demos for Harbor:
 
 |     Topic      |  URL1           |   URL2    | Harbor Version    |
 |----------------|---------------------|-------------------|-------------------|
-| **Intro to Harbor** (KubeCon EU 2019) | [youtube](https://youtu.be/REgvBPH369M) | | V1.8.0 |
-| **Deep Dive of Harbor** (KubeCon EU 2019) | [youtube](https://youtu.be/cGV9P3UqZB8) | | V1.8.0 |
+| **Intro to Harbor** (KubeCon EU 2019) [slides](https://kccnceu19.sched.com/event/MPhp/intro-harbor-henry-zhang-steven-ren-vmware) | [youtube](https://youtu.be/REgvBPH369M) | | V1.8.0 |
+| **Deep Dive of Harbor** (KubeCon EU 2019) [slides](https://kccnceu19.sched.com/event/MPjZ/deep-dive-harbor-steven-zou-daniel-jiang-vmware) | [youtube](https://youtu.be/cGV9P3UqZB8) | | V1.8.0 |
 | **Intro to Harbor** (KubeCon NA 2018) | [youtube](https://youtu.be/RZQVBWwGa2s) | | V1.6.0 |
 | **Deep Dive: Harbor** (KubeCon NA 2018) | [youtube](https://youtu.be/OKj1XxtsTCo) | | V1.6.0 |
 | **Fly Your Containerized Environments by Joint Work of Harbor and Dragonfly** (KubeCon NA 2018) | [youtube](https://youtu.be/kskWZsf_7oE) | | V1.6.0 |

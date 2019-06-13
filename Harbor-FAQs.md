@@ -67,7 +67,7 @@ About the detail of the token, please refer to the guide https://github.com/dock
 ## Authentication
 1> How to change auth mode when the auth_mode is not editable?
 
-Execute the following command to make the auth_mode editable
+[**A**] Execute the following command to make the auth_mode editable
 ```
 docker exec -it harbor-db bash
 psql -U postgres

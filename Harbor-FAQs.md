@@ -64,6 +64,18 @@ curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlo
 
 About the detail of the token, please refer to the guide https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.
 
+## Authentication
+1> How to change auth mode when the auth_mode is not editable?
+
+Execute the following command to make the auth_mode editable
+```
+docker exec -it harbor-db bash
+psql -U postgres
+\c registry
+select * from harbor_user
+delete from harbor_user where user_id > 2
+```
+Refresh the Harbor web console-> Configurations, then you can change the auth_mode.
 ## LDAP
 1> When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?
 

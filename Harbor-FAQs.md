@@ -86,3 +86,14 @@ Refresh the Harbor web console-> Configurations, then you can change the auth_mo
 `
 
 The `CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com` is the LDAP group DN, then only LDAP user in group harbor_users can login.
+
+2> When LDAP UID setting is changed, some LDAP user can not login
+
+[**A**] Because the LDAP user have logged in with different UID, some user information is cached in the Harbor DB. you can clean up the user information and try login again.
+```
+docker exec -it harbor-db bash
+psql -U postgres
+\c registry
+select * from harbor_user
+delete from harbor_user where user_id > 2
+```

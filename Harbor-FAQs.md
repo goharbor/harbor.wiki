@@ -72,8 +72,8 @@ About the detail of the token, please refer to the guide https://github.com/dock
 docker exec -it harbor-db bash
 psql -U postgres
 \c registry
-select * from harbor_user
-delete from harbor_user where user_id > 2
+select * from harbor_user;
+delete from harbor_user where user_id > 2;
 ```
 Refresh the Harbor web console-> Configurations, then you can change the auth_mode.
 ## LDAP
@@ -94,6 +94,6 @@ The `CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com` is the LDAP group DN,
 docker exec -it harbor-db bash
 psql -U postgres
 \c registry
-select * from harbor_user
-delete from harbor_user where user_id > 2
+select * from harbor_user;
+delete from harbor_user where user_id > 2;
 ```

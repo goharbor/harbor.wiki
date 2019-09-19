@@ -97,3 +97,14 @@ psql -U postgres
 select * from harbor_user;
 delete from harbor_user where user_id > 2;
 ```
+## CVE-2019-16097
+
+1> Can I workaround CVE-2019-16097?
+
+[**A**] The system admin can disable the `allow self-registration` both via UI and API.
+* UI: Configuration -> Authentication -> Allow Self-Registration(uncheck the checkbox)
+* API: You can use the configuration API to update Self-Registration to false.
+```
+PUT /api/configurations
+{"self_registration":false}
+```

@@ -1,3 +1,7 @@
+[Community Meeting Playlist](https://www.youtube.com/playlist?list=PLgInP-D86bCwTC0DYAa1pgupsQIAWPomv)
+
+[Full Harbor Demo Playlist](https://www.youtube.com/playlist?list=PLgInP-D86bCxyIEeRypVC2EDzx2hoph5a)
+
 Demos for Harbor:
 
 |     Topic      |  URL1           |   URL2    | Harbor Version    |

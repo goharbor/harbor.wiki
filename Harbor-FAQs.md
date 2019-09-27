@@ -54,7 +54,7 @@ Make sure you have a /data directory and follow the step in [enable https](https
 1> How to access the APIs of the Docker registry?  
 [**A**] First you need to request a token:  
 ```
-curl -i -k -u admin:Harbor12345 https://10.192.212.107/service/token?service=harbor-registry\&scope=repository:library/mysql/5.6.35:pull,push
+curl -i -k -u admin:Harbor12345 https://<harbor_host_or_ip>/service/token?service=harbor-registry&scope=repository:library/mysql:pull,push
 ```
 
 Then you can use the token to issue registry API:  

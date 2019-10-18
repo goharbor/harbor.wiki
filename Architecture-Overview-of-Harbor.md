@@ -23,25 +23,32 @@ As depicted in the above diagram, Harbor comprises the following components plac
 * Authentication & Authorization
   - requests are protected by the authentication service which can be powered by a local database, AD/LDAP or OIDC.
   - RBAC mechanism is enabled for performing authorizations to the related actions, e.g: pull/push an image
-* Config Management: covers the management of all the system configurations, like authentication type settings, email settings, and certificates etc..
+  - Token service is designed for issuing a token for every docker push/pull command according to a user’s role of a project. If there is no token in a request sent from a Docker client, the Registry will redirect the request to the token service.
+* Config Management: covers the management of all the system configurations, like authentication type settings, email settings, and certificates, etc..
 * Project Management: manages the base data and corresponding metadata of the project, which is created to isolate the managed artifacts.
 * Quota Management: manages the quota settings of projects and performs the quota validations when new pushes happened.
 * Chart Service: proxy the chart related requests to backend chartmuseum and provides several extensions to improve chart management experiences.
 * Tag Retention: manages the tag retention policies and perform and monitor the tag retention processes
 * Content Trust: add extensions to the trust capability provided by backend Notary to support the smoothly content trust process. At present, only container images are supported to sign.
 * Replication: manages the replication policies and registry adapters, triggers and monitors the concurrent replication processes.
-* Scan Management: manages the multiple configured scanners adapted by different providers and also provides scan summaries and reports for the specified artifacts. At present, only container images are supported to scan.
+* Scan Management: manages the multiple configured scanners adapted by different providers and also provides scan summaries and reports for the specified artifacts.
+  - The `Trivy` scanner provided by Aqua Security, the `Anchore Engine` scanner provided by Anchore and the `Clair` scanner sponsored by CentOS (Redhat) will be supported.
+  - At present, only container images are supported to scan.
 
-**Registry:** Responsible for storing Docker images and processing Docker push/pull commands. As Harbor needs to enforce access control to images, the Registry will direct clients to a token service to obtain a valid token for each pull or push request.
+**Job Service:** a general execution queue service to let other components/services submit requests of running asynchronous tasks concurrently with simple restful APIs
 
-**UI:** a graphical user interface to help users manage images on the Registry
+**Logs:** Log collector, responsible for collecting logs of other modules into a single place.
+
+**GC Controller:** manages the online GC schedule settings and start and track the GC progress.
+
+**Chart Museum:** a 3rd party chart repository server providing chart management and access APIs. To learn more details, check [here](https://chartmuseum.com).
+
+**Docker Registry:** a 3rd party registry server, responsible for storing Docker images and processing Docker push/pull commands. As Harbor needs to enforce access control to images, the Registry will direct clients to a token service to obtain a valid token for each pull or push request.
+
+**Notary:** a 3rd party content trust server, responsible for securely publishing and verifying content. To learn more details, check [here](https://github.com/theupdateframework/notary).
+
+**Web Portal:** a graphical user interface to help users manage images on the Registry
 Webhook: Webhook is a mechanism configured in the Registry so that image status changes in the Registry can be populated to the Webhook endpoint of Harbor. Harbor uses webhook to update logs, initiate replications, and some other functions.
-Token service: Responsible for issuing a token for every docker push/pull command according to a user’s role of a project. If there is no token in a request sent from a Docker client, the Registry will redirect the request to the token service.
-
-
-**Job services:** used for image replication, local images can be replicated(synchronized) to other Harbor instances.
-
-**Log collector:** Responsible for collecting logs of other modules in a single place.
 
 ## Implementation
 

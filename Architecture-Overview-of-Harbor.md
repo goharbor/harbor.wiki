@@ -2,18 +2,42 @@
 
 ![](https://github.com/goharbor/harbor/blob/master/docs/img/harbor-architecture-1.10.png)
 
-As depicted in the above diagram, Harbor comprises 6 components:
+version: **1.10** (ongoing)
 
-**Proxy:** Components of Harbor, such as registry, UI and token services, are all behind a reversed proxy. The proxy forwards requests from browsers and Docker clients to various backend services.
+As depicted in the above diagram, Harbor comprises the following components placed in the 3 layers:
+
+### Data Access Layer
+
+**k-v storage:** formed by Redis, provides data cache functions and supports temporarily persisting job metadata for the job service.
+
+**data storage:** multiple storages supported for data persistence as backend storage of registry and chart museum. For checking more details, please refer to the driver list document at [docker website](https://docs.docker.com/registry/storage-drivers/) and [ChartMuseum GitHub repository](https://github.com/chartmuseum/storage).
+
+**Database**: stores the related metadata of Harbor models, like projects, users, roles, replication policies, tag retention policies, scanners, charts, and images. PostgreSQL is adopted.
+
+### Fundamental Services
+
+**Proxy:** reverse-proxy formed by the Nginx Server to provide API routing capabilities. Components of Harbor, such as core, registry, web portal, and token services, etc., are all behind this reversed proxy. The proxy forwards requests from browsers and Docker clients to various backend services.
+
+**Core:** Harbor’s core functions, which mainly provides the following services:
+
+* Authentication & Authorization
+  - requests are protected by the authentication service which can be powered by a local database, AD/LDAP or OIDC.
+  - RBAC mechanism is enabled for performing authorizations to the related actions, e.g: pull/push an image
+* Config Management: covers the management of all the system configurations, like authentication type settings, email settings, and certificates etc..
+* Project Management: manages the base data and corresponding metadata of the project, which is created to isolate the managed artifacts.
+* Quota Management: manages the quota settings of projects and performs the quota validations when new pushes happened.
+* Chart Service: proxy the chart related requests to backend chartmuseum and provides several extensions to improve chart management experiences.
+* Tag Retention: manages the tag retention policies and perform and monitor the tag retention processes
+* Content Trust: add extensions to the trust capability provided by backend Notary to support the smoothly content trust process. At present, only container images are supported to sign.
+* Replication: manages the replication policies and registry adapters, triggers and monitors the concurrent replication processes.
+* Scan Management: manages the multiple configured scanners adapted by different providers and also provides scan summaries and reports for the specified artifacts. At present, only container images are supported to scan.
 
 **Registry:** Responsible for storing Docker images and processing Docker push/pull commands. As Harbor needs to enforce access control to images, the Registry will direct clients to a token service to obtain a valid token for each pull or push request.
-
-**Core services:** Harbor’s core functions, which mainly provides the following services:
 
 **UI:** a graphical user interface to help users manage images on the Registry
 Webhook: Webhook is a mechanism configured in the Registry so that image status changes in the Registry can be populated to the Webhook endpoint of Harbor. Harbor uses webhook to update logs, initiate replications, and some other functions.
 Token service: Responsible for issuing a token for every docker push/pull command according to a user’s role of a project. If there is no token in a request sent from a Docker client, the Registry will redirect the request to the token service.
-Database: Database stores the meta data of projects, users, roles, replication policies and images.
+
 
 **Job services:** used for image replication, local images can be replicated(synchronized) to other Harbor instances.
 

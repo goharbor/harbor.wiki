@@ -1,6 +1,6 @@
 ## Architecture
 
-![](http://www.think-foundry.com/wp-content/uploads/2016/09/article1_image2.png)
+![](https://github.com/goharbor/harbor/blob/master/docs/img/harbor-architecture-1.10.png)
 
 As depicted in the above diagram, Harbor comprises 6 components:
 

@@ -101,7 +101,7 @@ delete from harbor_user where user_id > 2;
 
 1> How can I workaround the CVE-2019-16097?
 
-[**A**] The system admin can disable the `allow self-registration` both via UI and API.
+[**A**] The system admin can disable the `allow self-registration` both via UI or API.
 * UI: Configuration -> Authentication -> Allow Self-Registration(uncheck the checkbox)
 * API: Use the configuration API to update Self-Registration.
 ```

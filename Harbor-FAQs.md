@@ -91,7 +91,11 @@
    Refresh the Harbor web console-> Configurations, then you can change the auth_mode.
 2. How to reset admin password?
    
-   [**A**]If the administrator have update his password in web console and forget it.
+   [**A**] The initial admin password can be found in harbor.yml,
+    ```
+    harbor_admin_password: <initial_admin_password>
+    ```
+    If the administrator have update his password in web console and forget it.
 
     Make sure the harbor server is running.
 

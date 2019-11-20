@@ -89,6 +89,25 @@
    delete from harbor_user where user_id > 2;
    ```
    Refresh the Harbor web console-> Configurations, then you can change the auth_mode.
+2. How to reset admin password?
+   
+   [**A**]If the administrator have update his password in web console and forget it.
+
+    Make sure the harbor server is running.
+
+    ```
+    docker exec -it harbor-db
+    psql -U postgres
+    \c registry
+    update harbor_user set salt='', password='' where user_id = 1; 
+    ```
+    Restart Harbor
+    ```
+    docker-compose down -v
+    docker-compose up -d
+    ```
+    Then you can login with the initial admin password
+
 ## LDAP
 1. When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?
 

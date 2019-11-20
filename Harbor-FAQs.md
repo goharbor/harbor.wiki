@@ -1,110 +1,121 @@
 # Installation
  
-1>When install Harbor it report follow Error:
+1. When install Harbor it report follow Error:
 
-`Traceback (most recent call last):
-  File "./prepare", line 110, in <module>
-    validate(rcp, args)
-  File "./prepare", line 31, in validate
-    raise Exception("Error: The path for certificate: %s is invalid" % cert_path)
-Exception: Error: The path for certificate: /data/cert/server.crt is invalid`
+    `Traceback (most recent call last):
+    File "./prepare", line 110, in <module>
+      validate(rcp, args)
+    File "./prepare", line 31, in validate
+      raise Exception("Error: The path for certificate: %s is invalid" % cert_path)
+    Exception: Error: The path for certificate: /data/cert/server.crt is invalid`  
+    **Root cause:**
+    This error was caused by when you enable https on harbor.cfg but don't have "/data" directory and create the 
+    harbor server ca certificate and server certificate
 
-**Root cause:**
-This error was caused by when you enable https on harbor.cfg but don't have "/data" directory and create the harbor server ca certificate and server certificate
+    **Solution:**
+    Make sure you have a /data directory and follow the step in [enable https] 
+    (https://github.com/vmware/harbor/blob/master/docs/configure_https.md)
 
-**Solution:**
-Make sure you have a /data directory and follow the step in [enable https](https://github.com/vmware/harbor/blob/master/docs/configure_https.md)
+1. How to customize the port that Harbor listens on?
 
-2>How to customize the port that Harbor listens on?
+    [**A**] Please refer to the [installation guide] 
+    (https://github.com/vmware/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a- 
+    customized-port).
 
-[**A**] Please refer to the [installation guide](https://github.com/vmware/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a-customized-port).
+1. How to initialized Harbor DB when use external database.
 
-
-3> How to initialized Harbor DB when use external database.
-
-[**A**]Please refer [load-harbor-db-schema](https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db-schema)
+    [**A**]Please refer [load-harbor-db-schema] 
+    (https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db- 
+    schema)
 
 # Usage
 
 ## Replication
-1>What happens if I update a same name image to Harbor with replication enabled?
+1. What happens if I update a same name image to Harbor with replication enabled?
 
-[**A**] It will overwrite the images both on the source and destination Harbor server
+    [**A**] It will overwrite the images both on the source and destination Harbor server
 
-2>Got `504 Gateway Time-out` error when replicating big images.
+1. Got `504 Gateway Time-out` error when replicating big images.
 
-[**A**] Please refer to issue [3446](https://github.com/vmware/harbor/issues/3446).
+    [**A**] Please refer to issue [3446](https://github.com/vmware/harbor/issues/3446).
 
-3>Can harbor send webhook notification like https://docs.docker.com/docker-hub/webhooks/ showing?
+1. Can harbor send webhook notification like https://docs.docker.com/docker-hub/webhooks/ showing?
 
-[**A**] No, Harbor does not support webhook notification of registry yet.
+   [**A**] No, Harbor does not support webhook notification of registry yet.
 
 ## Vulnerability scan
 
-1> Can I use the scan functionality when Harbor has no internet access?
+1. Can I use the scan functionality when Harbor has no internet access?
 
-[**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: [Import Clair vulnerability data](https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)
+   [**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: 
+   [Import Clair vulnerability data] 
+   (https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)
 
 ## Pulling and pushing images
-1> Why can not push image 192.168.0.1/hello-world:latest to Harbor?
+1. Why can not push image 192.168.0.1/hello-world:latest to Harbor?
 
-[**A**] At least two namespaces are needed for repository name in Harbor, so tag the image as 192.168.0.1/project_name/hello-world:latest should fix this. (Create the project on the web page first) 
+    [**A**] At least two namespaces are needed for repository name in Harbor, so tag the image as 
+  192.168.0.1/project_name/hello-world:latest should fix this. (Create the project on the web page first) 
 
 ## API
-1> How to access the APIs of the Docker registry?  
-[**A**] First you need to request a token:  
-```
-curl -i -k -u <username>:<password> https://<harbor_host_or_ip>/service/token?service=harbor-registry&scope=repository:library/mysql:pull,push
-```
+1. How to access the APIs of the Docker registry?  
+   [**A**] First you need to request a token:  
+   ```
+    curl -i -k -u <username>:<password> https://<harbor_host_or_ip>/service/token?service=harbor- 
+    registry&scope=repository:library/mysql:pull,push
+    ```
 
-Then you can use the token to issue registry API:  
-```
-curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlongtokenxxxxx“ -X GET https://10.192.212.107/v2/library/mysql/5.6.35/manifests/latest
-```
+    Then you can use the token to issue registry API:  
+   ```
+    curl -i -k -H "Content-Type: application/json" -H "Authorization:  Bearer longlongtokenxxxxx“ -X GET 
+   https://10.192.212.107/v2/library/mysql/5.6.35/manifests/latest
+   ```
 
-About the detail of the token, please refer to the guide https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.
+   About the detail of the token, please refer to the guide 
+    https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.
 
 ## Authentication
-1> How to change auth mode when the auth_mode is not editable?
+1. How to change auth mode when the auth_mode is not editable?
 
-[**A**] Execute the following command to make the auth_mode editable
-```
-docker exec -it harbor-db bash
-psql -U postgres
-\c registry
-select * from harbor_user;
-delete from harbor_user where user_id > 2;
-```
-Refresh the Harbor web console-> Configurations, then you can change the auth_mode.
+   [**A**] Execute the following command to make the auth_mode editable
+   ```
+   docker exec -it harbor-db bash
+   psql -U postgres
+   \c registry
+   select * from harbor_user;
+   delete from harbor_user where user_id > 2;
+   ```
+   Refresh the Harbor web console-> Configurations, then you can change the auth_mode.
 ## LDAP
-1> When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?
+1. When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?
 
-[**A**] You can add LDAP filter like that:
+    [**A**] You can add LDAP filter like that:
 
-`
-(&(objectclass=person)(memberof=CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com))
-`
+    `
+    (&(objectclass=person)(memberof=CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com))
+    `
 
-The `CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com` is the LDAP group DN, then only LDAP user in group harbor_users can login.
+     The `CN=harbor_users,OU=sample,OU=vmware,DC=harbor,DC=com` is the LDAP group DN, then only LDAP user in group harbor_users can login.
 
-2> When LDAP UID setting is changed, some LDAP user can not login
+1. When LDAP UID setting is changed, some LDAP user can not login
 
-[**A**] Because the LDAP user have logged in with different UID, some user information is cached in the Harbor DB. you can clean up the user information and try login again.
-```
-docker exec -it harbor-db bash
-psql -U postgres
-\c registry
-select * from harbor_user;
-delete from harbor_user where user_id > 2;
-```
-## CVE-2019-16097
+    [**A**] Because the LDAP user have logged in with different UID, some user information is cached in the 
+   Harbor DB. you can clean up the user information and try login again.
+   ```
+   docker exec -it harbor-db bash
+   psql -U postgres
+   \c registry
+   select * from harbor_user;
+    delete from harbor_user where user_id > 2;
+   ```
+   ## CVE-2019-16097
 
-1> How can I workaround the CVE-2019-16097?
+1. How can I workaround the CVE-2019-16097?
 
-[**A**] The system admin can disable the `allow self-registration` both via UI or API.
-* UI: Configuration -> Authentication -> Allow Self-Registration(uncheck the checkbox)
-* API: Use the configuration API to update Self-Registration.
-```
-PUT /api/configurations
-{"self_registration":false}
-```
+   [**A**] The system admin can disable the `allow self-registration` both via UI or API.
+    * UI: Configuration -> Authentication -> Allow Self-Registration(uncheck the checkbox)
+    * API: Use the configuration API to update Self-Registration.
+   ```
+   PUT /api/configurations
+   {"self_registration":false}
+   ```

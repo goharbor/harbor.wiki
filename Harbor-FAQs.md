@@ -24,10 +24,13 @@
 
 1. How to initialized Harbor DB when use external database.
 
-    [**A**]Please refer [load-harbor-db-schema] 
+    [**A**] Please refer [load-harbor-db-schema] 
     (https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db- 
     schema)
 
+1. Can't find the download certificate button
+
+    [**A**] Copy the ca certificate to /data/ca_download/ca.crt, then this download link is visible in web console.
 # Usage
 
 ## Replication

@@ -45,6 +45,21 @@
 1. Can harbor send webhook notification like https://docs.docker.com/docker-hub/webhooks/ showing?
 
    [**A**] No, Harbor does not support webhook notification of registry yet.
+1. If there are some replication tasks are `hung` (status is hung in the pending/running status), how can I fix them?
+   [**A**] Several ways you can have a try:
+    - Via harbor portal: Login Harbor as an administrator, select the numeric ID of the replication execution which has hung tasks under the `replication` section. Click the `Stop` button to stop the tasks.
+    - If the above approach can not resolve the "hung" issue, you can connect to the database to directly update the status of the hung tasks.
+    ```sql
+    # Make sure harbor is still running
+    docker exec -it harbor-db /bin/bash
+    # Enter the db container
+    # Connect to the database
+    psql -U postgres
+    # Change database to registry
+    \c registry
+    # Update the database records
+    UPDATE replication_task SET status = 'Stopped' WHERE status = 'InProgress';
+    ```
 
 ## Vulnerability scan
 

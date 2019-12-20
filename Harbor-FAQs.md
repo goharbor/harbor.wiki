@@ -46,7 +46,9 @@
 
    [**A**] No, Harbor does not support webhook notification of registry yet.
 1. If there are some replication tasks are `hung` (status is hung in the pending/running status), how can I fix them?
-   [**A**] Several ways you can have a try:
+   
+    [**A**] Several ways you can have a try:
+    
     - Via harbor portal: Login Harbor as an administrator, select the numeric ID of the replication execution which has hung tasks under the `replication` section. Click the `Stop` button to stop the tasks.
     - If the above approach can not resolve the "hung" issue, you can connect to the database to directly update the status of the hung tasks.
     ```sql

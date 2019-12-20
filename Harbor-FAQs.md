@@ -94,6 +94,24 @@
    About the detail of the token, please refer to the guide 
     https://github.com/docker/distribution/blob/master/docs/spec/auth/token.md.
 
+2. How to issue an API call in Harbor with version >= 1.10?
+
+[**A**] XSRF protection is enabled in Harbor V1.10. After this version, when you issue an API call, you can
+
+```shell
+# Send API call
+curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -k -i -d '{"data": "example"}'  https://<HOST>/api/system/scanAll/schedule
+
+# If 403 code is returned, extract the "_xsrf" value from the "Set-Cookie" header
+# e.g: Set-Cookie: _xsrf=eHR1d3JEQlBNU2JrTlIwcjdyY2hIZHBqWDU3bzI2Qnk=|1576117983208824582|c861b53e3e4fdcfc2f8f5b6c38cc14ed0a1272a8; Expires=Thu, 12 Dec 2019 03:33:03 UTC; Max-Age=3600; Path=/; Secure
+
+# As the _xsrf value is encoded with base64, decode it with base64 and get the raw value
+# e.g: base64-decode "eHR1d3JEQlBNU2JrTlIwcjdyY2hIZHBqWDU3bzI2Qnk=" to xtuwrDBPMSbkNR0r7rchHdpjX57o26By
+
+# Add "X-Xsrftoken" header with the decoded value and issue the API call again
+curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrftoken:xtuwrDBPMSbkNR0r7rchHdpjX57o26By" -k -i -d '{"data": "example"}'  https://<HOST>/api/system/scanAll/schedule
+```
+
 ## Authentication
 1. How to change auth mode when the auth_mode is not editable?
 

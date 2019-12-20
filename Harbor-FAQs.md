@@ -70,6 +70,13 @@
    [**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: 
    [Import Clair vulnerability data] 
    (https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)
+2. Scan all has been issued for a long while, but there still are some scanning tasks not completed. How can I fix it?
+   
+   [**A**] If the "Scan All" button is not disabled, you can click again. The new scanning processes will override the previous ones.
+   If the "Scan All" button is disabled, you can also trigger a new scan all process by issuing an API call.
+   ```
+   curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrftoken:xtuwrDBPMSbkNR0r7rchHdpjX57o26By" -k -i -d '{"schedule":{"type":"Manual"}}'  https://<HOST>/api/system/scanAll/schedule
+   ```
 
 ## Pulling and pushing images
 1. Why can not push image 192.168.0.1/hello-world:latest to Harbor?

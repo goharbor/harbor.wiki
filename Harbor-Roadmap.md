@@ -1,3 +1,5 @@
+For the latest information on what's coming next in Harbor, please visit our project board. https://github.com/orgs/goharbor/projects/1
+
 ## V1.8.0 
 **Target date: 20th of May**
 

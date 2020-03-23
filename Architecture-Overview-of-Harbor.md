@@ -2,7 +2,7 @@
 
 ![](https://github.com/goharbor/harbor/blob/master/docs/img/harbor-architecture-1.10.png)
 
-version: **1.10** (ongoing)
+version: **1.10**
 
 As depicted in the above diagram, Harbor comprises the following components placed in the 3 layers:
 

@@ -1,6 +1,6 @@
 ## Architecture
 
-![](https://github.com/goharbor/harbor/blob/master/docs/img/harbor-architecture-1.10.png)
+![](https://github.com/goharbor/harbor/blob/master/docs/1.10/img/harbor-architecture-1.10.png)
 
 version: **1.10**
 

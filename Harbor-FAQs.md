@@ -120,6 +120,7 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
 ```
 
 3. My Harbor is configured to use OIDC for authentication, how do I access Harbor's API?
+
 [**A**]  In such case, you have to use the OIDC token as bearer token to access Harbor's API.  
          For a concrete example, please refer to: 
          https://github.com/goharbor/harbor/issues/10597#issuecomment-603159112

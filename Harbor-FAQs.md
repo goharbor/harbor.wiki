@@ -119,6 +119,11 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -k -i -d '
 curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrftoken:xtuwrDBPMSbkNR0r7rchHdpjX57o26By" -k -i -d '{"data": "example"}'  https://<HOST>/api/system/scanAll/schedule
 ```
 
+3. My Harbor is configured to use OIDC for authentication, how do I access Harbor's API?
+[**A**]  In such case, you have to use the OIDC token as bearer token to access Harbor's API.  
+         For a concrete example, please refer to: 
+         https://github.com/goharbor/harbor/issues/10597#issuecomment-603159112
+
 ## Authentication
 1. How to change auth mode when the auth_mode is not editable?
 

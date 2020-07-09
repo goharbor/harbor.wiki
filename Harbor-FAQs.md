@@ -33,6 +33,52 @@
     [**A**] Copy the ca certificate to /data/ca_download/ca.crt, then this download link is visible in web console.
 # Usage
 
+
+## Modify the max connections of database
+
+Postgres is the database used by the harbor, the default `max_connections` of the database is 100. This value is small sometimes and may cause "pq: sorry, too many clients already" issue. The following is the workaround to modify the `max_connections` to 1000 manually.
+
+### Installed by installer (docker-compose)
+1. Goto the directory of the installer
+2. Modify the `max_connections` parameter
+```shell
+docker exec harbor-db cat /var/lib/postgresql/data/postgresql.conf | sed 's/max_connections = .*/max_connections = 1000/g' | docker exec -i harbor-db tee /var/lib/postgresql/data/postgresql.conf
+```
+3. Restart the postgresql
+```shell
+sudo docker-compose restart postgresql
+```
+4. Ensure that the `max_connections` changed to 1000
+```shell
+sudo docker-compose exec postgresql psql -c "SHOW max_connections"
+ max_connections
+-----------------
+ 1000
+(1 row)
+```
+
+### Installed by Helm
+1. Modify the `max_connections` parameter
+```shell
+NAMESPACE=the-namespace-of-harbor
+POD_NAME=`kubectl -n $NAMESPACE get pod -l "component=database,app=harbor" -o name`
+kubectl -n $NAMESPACE exec $POD_NAME -- cat /var/lib/postgresql/data/postgresql.conf | sed 's/max_connections = .*/max_connections = 1000/g' | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /var/lib/postgresql/data/postgresql.conf
+```
+
+2. Delete the pod of the database and wait Kubernetes schedule a new pod 
+```shell
+kubectl -n $NAMESPACE delete $POD_NAME
+kubectl -n $NAMESPACE wait --for=condition=ready $POD_NAME --timeout=60s
+```
+3. Ensure that the `max_connections` changed to 1000
+```shell
+kubectl -n $NAMESPACE exec $POD_NAME -- psql -c "SHOW max_connections"
+ max_connections
+-----------------
+ 1000
+(1 row)
+```
+
 ## Replication
 1. What happens if I update a same name image to Harbor with replication enabled?
 

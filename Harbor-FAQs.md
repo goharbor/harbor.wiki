@@ -34,7 +34,7 @@
 # Usage
 
 
-## Modify the max connections of database
+## Modify the max connections of the database for versions less than v2.0.2
 
 Postgres is the database used by the harbor, the default `max_connections` of the database is 100. This value is small sometimes and may cause "pq: sorry, too many clients already" issue. The following is the workaround to modify the `max_connections` to 1000 manually.
 

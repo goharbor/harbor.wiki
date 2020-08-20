@@ -40,9 +40,9 @@ Postgres is the database used by the harbor, the default `max_connections` of th
 
 ### Installed by installer (docker-compose)
 1. Goto the directory of the installer
-2. Modify the `max_connections` parameter
+2. Modify the `max_connections` parameter in /data/database/postgresql.conf
 ```shell
-docker exec harbor-db cat /var/lib/postgresql/data/postgresql.conf | sed 's/max_connections = .*/max_connections = 1000/g' | docker exec -i harbor-db tee /var/lib/postgresql/data/postgresql.conf
+max_connections=1000
 ```
 3. Restart the postgresql
 ```shell

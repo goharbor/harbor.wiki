@@ -38,3 +38,7 @@ See Harbor demos [here](https://github.com/goharbor/harbor/wiki/Video-demos-for-
 ## Articles
 * [Harbor Delivers a Trusted Cloud Native Registry](https://blogs.vmware.com/cloudnative/2018/06/14/harbor-delivers-a-trusted-cloud-native-registry/)
 * [Harbor Source Code Interpretation (Chinese)](https://jeremy-xu.oschina.io/2018/09/harbor%E6%BA%90%E7%A0%81%E8%A7%A3%E8%AF%BB/)
+
+## Harbor Book
+
+Related to [Harbor Book](https://github.com/goharbor/harbor/wiki/Harbor-Book)

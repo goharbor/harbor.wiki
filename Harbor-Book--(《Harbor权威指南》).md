@@ -1,3 +1,5 @@
+The first book about Harbor is published in Chinese.
+
 《Harbor权威指南》
 
 这是一本全面介绍Harbor云原生制品仓库的书籍，涵盖Harbor架构、原理、配置、定制化开发、项目治理和成功案例等内容，并对用户使用Harbor的常见问题进行了分析和解答。

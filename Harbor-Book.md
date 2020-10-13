@@ -7,7 +7,7 @@
 
 Order here: https://item.jd.com/12985422.html
 
-If there is enough interest, the maintainers and contributors will release an English version as well. Please let us know.
+If there is enough interest, the maintainers and contributors may consider to release an English version as well. Please let us know.
 
 # 《Harbor权威指南》
 

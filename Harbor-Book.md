@@ -1,13 +1,13 @@
 ### **The Authoritative Guide of Harbor** - the first book about Harbor is published in Chinese. 
 
-- Authored by Harbor maintainers
+- Authored by Harbor maintainers and contributors
 - Get insights into the architecture, mechanics, configuration and customization of Harbor
 - Learn about Harbor success stories through Case Studies
 - Learn how to operate Harbor - For cloud native engineers, architects, and contributors
 
 Order here: https://item.jd.com/12985422.html
 
-
+If there is enough interest, the maintainers and contributors will release an English version as well. Please let us know.
 
 # 《Harbor权威指南》
 

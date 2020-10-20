@@ -239,3 +239,21 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
    PUT /api/configurations
    {"self_registration":false}
    ```
+
+## Stuck in read-only mode
+
+Before the Harbor V2.1 release, the Harbor will be put into `read-only` mode when the GC task is started and change back to normal mode when GC is completed. GC task can also be set as a scheduled task that is executed periodically. Sometimes the GC task that is running in jobservice may be failed to report the status change to the Harbor core and then cause the `read-only` mode can not be changed back. The whole harbor is stuck in the `read-only` mode as the GC task is periodically running.
+
+1. A quick workaround solution
+
+>Disable the `read-only` mode in the system configuration page immediately.
+
+2. Workaround solution at jobservice side
+
+1. Enter your Redis container `docker exec -ti redis /bin/bash`
+1. Connect to the Redis `redis-cli -n 2` **2** is the db index for jobservice (you can find the settings in the installation configuration yaml file `harbror.yaml`)
+1. Find all the schedule policies related to `IMAGE_GC` wth command `zrange {harbor_job_service_namespace}:period:policies 0 -1`
+    - Delete them with the command `ZREMRANGEBYLEX {harbor_job_service_namespace}:period:policies [INDEX] [INDEX]` **NOTE:** [INDEX] is the ID number you found at step `3`
+1. Find all the tasks that have been scheduled for executing and related to `IMAGE_GC` with command `zrange {harbor_job_service_namespace}:scheduled 0 -1`
+    - Delete them with the command `ZREMRANGEBYLEX {harbor_job_service_namespace}:scheduled [INDEX] [INDEX]` **NOTE:** [INDEX] is the ID number you found at step `4`
+1. Reset your GC schedule at the GC management page if necessary

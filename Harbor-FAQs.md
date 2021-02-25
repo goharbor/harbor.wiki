@@ -31,6 +31,11 @@
 1. Can't find the download certificate button
 
     [**A**] Copy the ca certificate to /data/ca_download/ca.crt, then this download link is visible in web console.
+
+1. Internal certs enabled Harbor fail to start up after upgrading from the version before v2.2.0 to newer version. 
+
+    [**A**] This may caused by Golang version upgrading to `1.5.0`. Which force the SAN extension included in cert file. So you need to add SAN to your certs file. More information please refer [this](https://github.com/goharbor/website/pull/172)
+
 # Usage
 
 

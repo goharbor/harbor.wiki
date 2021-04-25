@@ -233,6 +233,12 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
    select * from harbor_user;
     delete from harbor_user where user_id > 2;
    ```
+1. How to add a certificate for the LDAP server?
+
+    [**A**] After installed the Harbor, there is a directory under  common/config/shared/trust-certificates
+Copy the LDAP certificate, for example, ldap_ca.crt to this directory and restart the Harbor, 
+The certificate is added to the trust store of the core container, and then you could enable “Verify Cert” in the LDAP configuration.
+
 ## CVE-2019-16097
 
 1. How can I workaround the CVE-2019-16097?

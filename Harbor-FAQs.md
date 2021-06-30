@@ -278,10 +278,10 @@ If you're experiencing the key not found error descripted as https://github.com/
 docker exec -it harbor-db bash
 psql -U postgres
 \c notarysigner
-delete from private_keys where gun = '${host}/${project}/${repository}’;
+delete from private_keys where gun = '${host}/${project}/${repository}';
 
 \c notaryserver
-delete from tuf_files where gun = '${host}/${project}/${repository}’;
+delete from tuf_files where gun = '${host}/${project}/${repository}';
 ```
 
 2. Remove local tuf

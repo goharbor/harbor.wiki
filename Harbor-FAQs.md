@@ -268,3 +268,26 @@ Before the Harbor V2.1 release, the Harbor will be put into `read-only` mode whe
 1. Find all the tasks that have been scheduled for executing and related to `IMAGE_GC` with command `zrange {harbor_job_service_namespace}:scheduled 0 -1`
     - Delete them with the command `ZREMRANGEBYLEX {harbor_job_service_namespace}:scheduled [INDEX] [INDEX]` **NOTE:** [INDEX] is the ID number you found at step `4`
 1. Reset your GC schedule at the GC management page if necessary
+
+## Notary Key Not found 
+If you're experiencing the key not found error descripted as https://github.com/goharbor/harbor/issues/14932 in the particular path mentioned by https://github.com/goharbor/harbor/commit/4017e995b7ada3bcb54ba30b2a86a7559cbcf1a9. Please follow the steps to resolve:
+
+1. Remove gun from notary DB.
+
+```
+docker exec -it harbor-db bash
+psql -U postgres
+\c notarysigner
+delete from private_keys where gun = '${host}/${project}/${repository}’;
+
+\c notaryserver
+delete from tuf_files where gun = '${host}/${project}/${repository}’;
+```
+
+2. Remove local tuf
+
+```
+rm -rf ${notary_cache_directory}/tuf/${host}/${project}/${repository}/*
+```
+
+By default, notary is using `~/.docker/trust` as the local cache directory.

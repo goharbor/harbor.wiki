@@ -291,3 +291,32 @@ rm -rf ${notary_cache_directory}/tuf/${host}/${project}/${repository}/*
 ```
 
 By default, notary is using `~/.docker/trust` as the local cache directory.
+
+## Trivy in Air-Gapped Environment
+The trivy scanner can be used in air-gapped environments. The following is the steps.
+1. Install the harbor with `skip_update=false` for the trivy configuration.
+2. Download the vulnerability database
+```bash
+$ wget https://github.com/aquasecurity/trivy-db/releases/latest/download/trivy-offline.db.tgz
+$ tar xvf trivy-offline.db.tgz
+x trivy.db
+x metadata.json
+```
+3. Put the DB file in Trivy's cache directory
+> For the harbor installed by the installer
+```bash
+$ docker exec -u scanner trivy-adapter mkdir -p /home/scanner/.cache/trivy/db/
+$ docker cp ~/Repos/harbor-ci//trivy_db/metadata.json trivy-adapter:/tmp/metadata.json
+$ docker cp ~/Repos/harbor-ci//trivy_db/trivy.db trivy-adapter:/tmp/trivy.db
+$ docker exec -u scanner trivy-adapter cp /tmp/metadata.json /home/scanner/.cache/trivy/db/metadata.json
+$ docker exec -u scanner trivy-adapter cp /tmp/trivy.db /home/scanner/.cache/trivy/db/trivy.db
+```
+> For the harbor installed by the harbor-helm
+```bash
+$ NAMESPACE=the-namespace-of-harbor
+$ POD_NAME=`kubectl -n $NAMESPACE get pod -l "component=trivy" -o name`
+$ kubectl -n $NAMESPACE exec $POD_NAME -- mkdir -p /home/scanner/.cache/trivy/db/ 
+$ cat metadata.json | kubectl -n $NAMESPACE exec $POD_NAME -- tee /home/scanner/.cache/trivy/db/metadata.json
+$ cat trivy.db | kubectl -n $NAMESPACE exec $POD_NAME -- tee /home/scanner/.cache/trivy/db/trivy.db
+```
+

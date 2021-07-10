@@ -306,8 +306,8 @@ x metadata.json
 > For the harbor installed by the installer
 ```bash
 $ docker exec -u scanner trivy-adapter mkdir -p /home/scanner/.cache/trivy/db/
-$ docker cp ~/Repos/harbor-ci//trivy_db/metadata.json trivy-adapter:/tmp/metadata.json
-$ docker cp ~/Repos/harbor-ci//trivy_db/trivy.db trivy-adapter:/tmp/trivy.db
+$ docker cp metadata.json trivy-adapter:/tmp/metadata.json
+$ docker cp trivy_db/trivy.db trivy-adapter:/tmp/trivy.db
 $ docker exec -u scanner trivy-adapter cp /tmp/metadata.json /home/scanner/.cache/trivy/db/metadata.json
 $ docker exec -u scanner trivy-adapter cp /tmp/trivy.db /home/scanner/.cache/trivy/db/trivy.db
 ```

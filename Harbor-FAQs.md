@@ -316,7 +316,7 @@ $ docker exec -u scanner trivy-adapter cp /tmp/trivy.db /home/scanner/.cache/tri
 $ NAMESPACE=the-namespace-of-harbor
 $ POD_NAME=`kubectl -n $NAMESPACE get pod -l "component=trivy" -o name`
 $ kubectl -n $NAMESPACE exec $POD_NAME -- mkdir -p /home/scanner/.cache/trivy/db/ 
-$ cat metadata.json | kubectl -n $NAMESPACE exec $POD_NAME -- tee /home/scanner/.cache/trivy/db/metadata.json
-$ cat trivy.db | kubectl -n $NAMESPACE exec $POD_NAME -- tee /home/scanner/.cache/trivy/db/trivy.db
+$ cat metadata.json | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /home/scanner/.cache/trivy/db/metadata.json 1>/dev/null
+$ cat trivy.db | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /home/scanner/.cache/trivy/db/trivy.db 1>/dev/null
 ```
 

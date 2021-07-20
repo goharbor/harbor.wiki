@@ -319,4 +319,24 @@ $ kubectl -n $NAMESPACE exec $POD_NAME -- mkdir -p /home/scanner/.cache/trivy/db
 $ cat metadata.json | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /home/scanner/.cache/trivy/db/metadata.json 1>/dev/null
 $ cat trivy.db | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /home/scanner/.cache/trivy/db/trivy.db 1>/dev/null
 ```
+## Chartmuseum
+1. Failed to delete the existing chart
 
+When deleting an existing chart, failed with error: "fail to get chart version: improper constraint: xxx-xxx-xxx"
+This issue often happens when the chart version doesn't follow the semver, it can be uploaded, but can't be removed.
+The workaround to remove these charts
+
+```
+# Stop the Harbor
+
+cd /data/chart_storage/<project of the chartmuseum uploaded>
+# remove chart files
+rm <chart files>.tgz 
+# Remove the index-cache.yaml, it will generate when next start
+rm -rf /data/chart_storage/<project of the chartmuseum uploaded>/index-cache.yaml
+# cleanup redis cache
+rm /data/redis/*
+
+# Start the Harbor
+# Then deleted charts should be removed from the Harbor, remain charts should be visible.
+```

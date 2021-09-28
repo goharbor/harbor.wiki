@@ -73,7 +73,7 @@ kubectl -n $NAMESPACE exec $POD_NAME -- cat /var/lib/postgresql/data/postgresql.
 ```shell
 max_connections=1000
 ```
-3. Write back the `postgresql.conf` to database pod
+3. Write back the `postgresql.conf` to the database
 ```shell
 NAMESPACE=the-namespace-of-harbor
 POD_NAME=`kubectl -n $NAMESPACE get pod -l "component=database,app=harbor" -o name`

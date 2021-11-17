@@ -304,7 +304,7 @@ By default, notary is using `~/.docker/trust` as the local cache directory.
 
 ## Trivy in Air-Gapped Environment
 The trivy scanner can be used in air-gapped environments. The following is the steps.
-1. Install the harbor with `skip_update=false` for the trivy configuration.
+1. Install the harbor with `skip_update=true` for the trivy configuration.
 2. Download the vulnerability database
 ```bash
 $ wget https://github.com/aquasecurity/trivy-db/releases/latest/download/trivy-offline.db.tgz

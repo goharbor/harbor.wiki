@@ -311,6 +311,8 @@ $ wget https://github.com/aquasecurity/trivy-db/releases/latest/download/trivy-o
 $ tar xvf trivy-offline.db.tgz
 x trivy.db
 x metadata.json
+$ chmod o+r trivy.db
+$ chmod o+r metadata.json
 ```
 3. Put the DB file in Trivy's cache directory
 > For the harbor installed by the installer

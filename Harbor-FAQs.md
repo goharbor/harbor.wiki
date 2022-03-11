@@ -139,8 +139,9 @@ kubectl -n $NAMESPACE exec $POD_NAME -- psql -c "SHOW max_connections"
    curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrftoken:xtuwrDBPMSbkNR0r7rchHdpjX57o26By" -k -i -d '{"schedule":{"type":"Manual"}}'  https://<HOST>/api/system/scanAll/schedule
    ```
 3. Can I disable vulnerability scan against language-specific package and/or associated library packages?
+   
    [**A**] If users deploy a harbor instance via harbor-helm, they can set trivy.vulnType to `os` only, instead of the default value of 
-   `os,library`, so that the Language-specific packages or associated library packages will not be scan for vulnerabilities.
+   `os,library`, so that the Language-specific packages or associated library packages will not be scanned for vulnerabilities.
 
 ## Pulling and pushing images
 1. Why can not push image 192.168.0.1/hello-world:latest to Harbor?

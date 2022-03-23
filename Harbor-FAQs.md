@@ -96,7 +96,7 @@ kubectl -n $NAMESPACE exec $POD_NAME -- psql -c "SHOW max_connections"
 (1 row)
 ```
 
-### For version > 2.0.2
+### For version >= 2.0.2
 
 Set an environment for harbor-db
 ```

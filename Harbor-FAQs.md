@@ -187,8 +187,15 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
 3. My Harbor is configured to use OIDC for authentication, how do I access Harbor's API?
 
 [**A**]  In such case, you have to use the OIDC token as bearer token to access Harbor's API.  
-         For a concrete example, please refer to: 
-         https://github.com/goharbor/harbor/issues/10597#issuecomment-603159112
+         Keycloak example, please refer to:  
+         https://github.com/goharbor/harbor/issues/10597#issuecomment-603159112  
+         Azure AD example, please refer to:  
+         https://github.com/goharbor/harbor/issues/13683#issuecomment-739036574  
+         Dex example, please refer to:  
+         https://dexidp.io/docs/using-dex/  
+         Or set the Harbor log level to debug and get the bearer token from the `core.log`  
+
+    Raw ID token for verification: <bearer token>
 
 ## Authentication
 1. How to change auth mode when the auth_mode is not editable?

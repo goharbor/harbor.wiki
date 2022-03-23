@@ -39,11 +39,13 @@
 # Usage
 
 
-## Modify the max connections of the database for versions less than v2.0.2
+## Modify the max connections of the database
+
+### For versions less than v2.0.2
 
 Postgres is the database used by the harbor, the default `max_connections` of the database is 100. This value is small sometimes and may cause "pq: sorry, too many clients already" issue. The following is the workaround to modify the `max_connections` to 1000 manually.
 
-### Installed by installer (docker-compose)
+#### Installed by installer (docker-compose)
 1. Goto the directory of the installer
 2. Modify the `max_connections` parameter in /data/database/postgresql.conf
 ```shell
@@ -62,7 +64,7 @@ sudo docker-compose exec postgresql psql -c "SHOW max_connections"
 (1 row)
 ```
 
-### Installed by Helm
+#### Installed by Helm
 1. Fetch the `postgresql.conf` from the database pod
 ```shell
 NAMESPACE=the-namespace-of-harbor
@@ -93,6 +95,14 @@ kubectl -n $NAMESPACE exec $POD_NAME -- psql -c "SHOW max_connections"
  1000
 (1 row)
 ```
+
+### For version > 2.0.2
+
+Set an environment for harbor-db
+```
+POSTGRES_MAX_CONNECTIONS = 1000
+```
+Then restart harbor-db container or pod, it will pickup the configuration from env.
 
 ## Replication
 1. What happens if I update a same name image to Harbor with replication enabled?

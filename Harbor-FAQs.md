@@ -373,3 +373,23 @@ rm /data/redis/*
 # Start the Harbor
 # Then deleted charts should be removed from the Harbor, remain charts should be visible.
 ```
+
+# Create index for Harbor tables to improve performance
+```
+-- task
+CREATE INDEX IF NOT EXISTS idx_task_job_id ON task (job_id);
+-- execution
+CREATE INDEX IF NOT EXISTS idx_execution_vendor_type_vendor_id ON execution (vendor_type, vendor_id)
+CREATE INDEX IF NOT EXISTS idx_execution_start_time ON execution(start_time)
+-- audit_log
+CREATE INDEX IF NOT EXISTS idx_audit_log_project_id ON audit_log (project_id);
+-- artifact
+-- CREATE INDEX IF NOT EXISTS idx_artifact_repository_name ON artifact (repository_name);
+-- or
+CREATE INDEX concurrently idx_artifact_repository_name ON artifact USING hash (repository_name);
+CREATE INDEX IF NOT EXISTS idx_artifact_repository_id ON artifact (repository_id);
+CREATE INDEX IF NOT EXISTS idx_artifact_project_id ON artifact (project_id);
+-- remove index has drawback 
+DROP INDEX IF EXISTS idx_audit_log_op_time; 
+-----------------------------------------------
+```

@@ -391,5 +391,4 @@ CREATE INDEX IF NOT EXISTS idx_artifact_repository_id ON artifact (repository_id
 CREATE INDEX IF NOT EXISTS idx_artifact_project_id ON artifact (project_id);
 -- remove index has drawback 
 DROP INDEX IF EXISTS idx_audit_log_op_time; 
------------------------------------------------
 ```

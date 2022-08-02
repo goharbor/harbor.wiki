@@ -414,5 +414,5 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
       > docker exec -it harbor-db bash
       > psql -U postgres -d registry
    2. Update Robot Account Expiration Time
-      > update robot set expiresat = '<expiresat>', duration = '<duration>' where id = '<robot_account_id>';
+      > update robot set expiresat = <expiresat>, duration = <duration> where id = <robot_account_id>;
 ```

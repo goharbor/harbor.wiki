@@ -407,3 +407,12 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
       > rm -rf /data/redis/*
       > docker-compose up -d
 ```
+## Robot Account
+1. Extend Robot Account Expiration Time by Modifying Database
+```
+   1. Into the database
+      > docker exec -it harbor-db bash
+      > psql -U postgres -d registry
+   2. Update Robot Account Expiration Time
+      > update robot set expiresat = '<expiresat>', duration = '<duration>' where id = '<robot_account_id>';
+```

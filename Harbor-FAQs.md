@@ -374,14 +374,14 @@ rm /data/redis/*
 # Then deleted charts should be removed from the Harbor, remain charts should be visible.
 ```
 ## Robot Account
-1. Failed to edit System Robot Account of Cover all projects
+1. Failed to edit System Robot Account with all-projects covering.
 
-A [regression issue](https://github.com/goharbor/harbor/issues/17249) was introduced in Harbor v2.5.3 which will cause the edit of the System Robot Account of Cover all projects to fail, you can use the following workaround to edit your System Robot Account
+A [regression issue](https://github.com/goharbor/harbor/issues/17249) was introduced in Harbor v2.5.3 which will cause the failure of updating the System Robot Account with all-projects access.  You can use the bellowing workaround to recreate your System Robot Account without usage impact. 
 ```
    1. You need to know the name and secret of the System Robot Account you want to edit.
    2. Delete this System Robot Account.
    3. Create a new System Robot Account and enter your previous System Robot Account name and the fields(Expiration time, Description) you want to edit.
-   4. Refresh the secret of this System Robot Account to the previous secret.
+   4. Refresh the secret of this System Robot Account with previous secret.
    5. This will not affect your System Robot Account usage because the name and secret are not changed.
 ```
 # Create index for Harbor tables to improve performance

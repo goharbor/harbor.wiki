@@ -404,6 +404,7 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
 ```
 ## Job Service
 1. There are too many jobs in pending/running state, how to clean it?
+
 ```
    1. Stop all the jobs with a schedule, such as tag retention, image scan and GC job.
    2. Mark pending task into Error 
@@ -418,6 +419,8 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
       > docker-compose up -d
 ```
 
-### Pull count in kubernetes
-    Sometimes when deploy application in kubernetes, why the repository's pull count is not updated?
-    [**A**] It is the implementation of the container runtime, first it sends a HEAD request to the registry, and then the client gets the digest of the manifest from the response, and if there is any image in the local cache with the same digest, it uses the image in the local cache and skip to pull the image, that is why the pull count is not updated. Only GET requests to manifest update the pull count, HEAD requests have no impact on the pull count.
+### Why it doesn't count the pull request from Kubernetes
+
+Sometimes when deploy application in kubernetes, why the repository's pull count is not updated?
+
+[**A**] It is the implementation of the container runtime, first it sends a HEAD request to the registry, and then the client gets the digest of the manifest from the response, and if there is any image in the local cache with the same digest, it uses the image in the local cache and skip to pull the image, that is why the pull count is not updated. Only GET requests to manifest update the pull count, HEAD requests have no impact on the pull count.

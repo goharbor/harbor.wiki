@@ -417,3 +417,7 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
       > rm -rf /data/redis/*
       > docker-compose up -d
 ```
+
+### Pull count in kubernetes
+    Sometimes when deploy application in kubernetes, why the repository's pull count is not updated?
+    [**A**] It is the implementation of the container runtime, first it sends a HEAD request to the registry, and then the client gets the digest of the manifest from the response, and if there is any image in the local cache with the same digest, it uses the image in the local cache and skip to pull the image, that is why the pull count is not updated. Only GET requests to manifest update the pull count, HEAD requests have no impact on the pull count.

@@ -200,7 +200,7 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
          Keycloak example, please refer to:  
          https://github.com/goharbor/harbor/issues/10597#issuecomment-603159112  
          Azure AD example, please refer to:  
-         https://github.com/goharbor/harbor/issues/13683#issuecomment-739036574  
+         https://github.com/goharbor/harbor/issues/9193#issuecomment-1317557916  
          Dex example, please refer to:  
          https://dexidp.io/docs/using-dex/  
          Or set the Harbor log level to debug and get the bearer token from the `core.log`  
@@ -242,6 +242,10 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
     ```
     Then you can login with the initial admin password
     * If the Harbor is installed in Kubernetes, you could reset the password with the same approache, just replace the docker command with kubectl command and restart the harbor-core pod after updating the harbor_user table.
+
+3. How to configure Azure Active Directory as the OIDC provider?
+
+   [**A**] Refer to this issue: https://github.com/goharbor/harbor/issues/9193#issuecomment-1317557916
 
 ## LDAP
 1. When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?

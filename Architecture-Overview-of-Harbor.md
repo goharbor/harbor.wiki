@@ -8,7 +8,7 @@ With Harbor V2.0, users can manage images, manifest lists, Helm charts, CNABs, O
 
 The diagram shown below is the overall architecture of the Harbor registry.
 
-![arch](https://github.com/goharbor/harbor/blob/release-2.0.0/docs/img/architecture/architecture.png)
+![arch](https://github.com/goharbor/website/blob/main/docs/img/architecture/architecture.png)
 
 version: **2.0**
 

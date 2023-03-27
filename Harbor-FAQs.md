@@ -428,7 +428,7 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
 Because harbor proxy relies on HEAD request to link the digest and the tag.
 If the tag and its digest information are cached locally, then it won't send the HEAD request to the server, then the Harbor doesn't link the tag and the digest.
 
-### Why it doesn't count the pull request from Kubernetes
+## Why it doesn't count the pull request from Kubernetes
 
 Sometimes when deploy application in kubernetes, why the repository's pull count is not updated?
 

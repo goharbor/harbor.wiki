@@ -1,4 +1,4 @@
-1. Set up another local Harbor server (install with offline installer), or any existing local Harbor server with version > 2.2.x and installed with offline installer 
+1. Set up another local Harbor server (install with offline installer), or any existing local Harbor server with version > 2.2.x and installed with offline installer, please do not install this harbor instance on kubernetes.
 
 2. Log in to the local Harbor server, and create a registry point to the source Harbor
 

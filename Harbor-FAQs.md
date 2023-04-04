@@ -342,6 +342,17 @@ docker exec -u scanner trivy-adapter cp $TRIVY_TEMP_DIR/db/metadata.json /home/s
 docker exec -u scanner trivy-adapter cp $TRIVY_TEMP_DIR/db/trivy.db /home/scanner/.cache/trivy/db/
 docker exec -u scanner trivy-adapter rm -rf $TRIVY_TEMP_DIR
 ```
+> For the harbor installed by the harbor-helm
+```bash
+NAMESPACE=the-namespace-of-harbor
+POD_NAME=`kubectl -n $NAMESPACE get pod -l "component=trivy" -o name`
+kubectl -n $NAMESPACE exec $POD_NAME -- mkdir -p /home/scanner/.cache/trivy/db/
+TRIVY_TEMP_DIR=$(kubectl -n $NAMESPACE exec $POD_NAME -- mktemp -d)
+kubectl -n $NAMESPACE exec $POD_NAME -- trivy --cache-dir $TRIVY_TEMP_DIR image --download-db-only
+kubectl -n $NAMESPACE exec $POD_NAME -- cp $TRIVY_TEMP_DIR/db/metadata.json /home/scanner/.cache/trivy/db/
+kubectl -n $NAMESPACE exec $POD_NAME -- cp $TRIVY_TEMP_DIR/db/trivy.db /home/scanner/.cache/trivy/db/
+kubectl -n $NAMESPACE exec $POD_NAME -- rm -rf $TRIVY_TEMP_DIR
+```
 
 **Trivy Version <= v0.22.0**
 

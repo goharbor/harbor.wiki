@@ -329,11 +329,25 @@ rm -rf ${notary_cache_directory}/tuf/${host}/${project}/${repository}/*
 By default, notary is using `~/.docker/trust` as the local cache directory.
 
 ## Trivy in Air-Gapped Environment
+**Trivy Version >= v0.23.0**
+1. Install the harbor with `skip_update=true` and `offline_scan=true` for the trivy configuration.
+2. Download the vulnerability database and put the DB file in Trivy's cache directory
+> For the harbor installed by the Harbor offline-installer
+```bash
+docker exec -u scanner trivy-adapter mkdir -p /home/scanner/.cache/trivy/db/
+TRIVY_TEMP_DIR=$(docker exec -u scanner trivy-adapter mktemp -d)
+docker exec -u scanner trivy-adapter trivy --cache-dir $TRIVY_TEMP_DIR image --download-db-only
+docker exec -u scanner trivy-adapter cp $TRIVY_TEMP_DIR/db/metadata.json /home/scanner/.cache/trivy/db/
+docker exec -u scanner trivy-adapter cp $TRIVY_TEMP_DIR/db/trivy.db /home/scanner/.cache/trivy/db/
+docker exec -u scanner trivy-adapter rm -rf $TRIVY_TEMP_DIR
+```
+
+**Trivy Version <= v0.22.0**
 The trivy scanner can be used in air-gapped environments. The following is the steps.
-1. Install the harbor with `skip_update=true` for the trivy configuration.
+1. Install the harbor with `skip_update=true` and `offline_scan=true` for the trivy configuration.
 2. Download the vulnerability database
 ```bash
-$ wget https://github.com/aquasecurity/trivy-db/releases/latest/download/trivy-offline.db.tgz
+$ wget https://github.com/aquasecurity/trivy-db/releases/tag/v1-2023020812
 $ tar xvf trivy-offline.db.tgz
 x trivy.db
 x metadata.json
@@ -345,7 +359,7 @@ $ chmod o+r metadata.json
 ```bash
 $ docker exec -u scanner trivy-adapter mkdir -p /home/scanner/.cache/trivy/db/
 $ docker cp metadata.json trivy-adapter:/tmp/metadata.json
-$ docker cp trivy_db/trivy.db trivy-adapter:/tmp/trivy.db
+$ docker cp trivy.db trivy-adapter:/tmp/trivy.db
 $ docker exec -u scanner trivy-adapter cp /tmp/metadata.json /home/scanner/.cache/trivy/db/metadata.json
 $ docker exec -u scanner trivy-adapter cp /tmp/trivy.db /home/scanner/.cache/trivy/db/trivy.db
 ```

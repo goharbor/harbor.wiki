@@ -332,26 +332,29 @@ By default, notary is using `~/.docker/trust` as the local cache directory.
 **Trivy Version >= v0.23.0**
 
 1. Install the harbor with `skip_update=true` and `offline_scan=true` for the trivy configuration.
-2. Download the vulnerability database and put the DB file in Trivy's cache directory
+2. Download the vulnerability database
+```bash
+TRIVY_TEMP_DIR=$(mktemp -d)
+trivy --cache-dir $TRIVY_TEMP_DIR image --download-db-only
+chmod o+r $TRIVY_TEMP_DIR/db/metadata.json
+chmod o+r $TRIVY_TEMP_DIR/db/trivy.db
+```
+3. Put the DB file in Trivy's cache directory
 > For the harbor installed by the Harbor offline-installer
 ```bash
 docker exec -u scanner trivy-adapter mkdir -p /home/scanner/.cache/trivy/db/
-TRIVY_TEMP_DIR=$(docker exec -u scanner trivy-adapter mktemp -d)
-docker exec -u scanner trivy-adapter trivy --cache-dir $TRIVY_TEMP_DIR image --download-db-only
-docker exec -u scanner trivy-adapter cp $TRIVY_TEMP_DIR/db/metadata.json /home/scanner/.cache/trivy/db/
-docker exec -u scanner trivy-adapter cp $TRIVY_TEMP_DIR/db/trivy.db /home/scanner/.cache/trivy/db/
-docker exec -u scanner trivy-adapter rm -rf $TRIVY_TEMP_DIR
+docker cp $TRIVY_TEMP_DIR/db/metadata.json trivy-adapter:/tmp/metadata.json
+docker cp $TRIVY_TEMP_DIR/db/trivy.db trivy-adapter:/tmp/trivy.db
+docker exec -u scanner trivy-adapter cp /tmp/metadata.json /home/scanner/.cache/trivy/db/metadata.json
+docker exec -u scanner trivy-adapter cp /tmp/trivy.db /home/scanner/.cache/trivy/db/trivy.db
 ```
 > For the harbor installed by the harbor-helm
 ```bash
 NAMESPACE=the-namespace-of-harbor
 POD_NAME=`kubectl -n $NAMESPACE get pod -l "component=trivy" -o name`
-kubectl -n $NAMESPACE exec $POD_NAME -- mkdir -p /home/scanner/.cache/trivy/db/
-TRIVY_TEMP_DIR=$(kubectl -n $NAMESPACE exec $POD_NAME -- mktemp -d)
-kubectl -n $NAMESPACE exec $POD_NAME -- trivy --cache-dir $TRIVY_TEMP_DIR image --download-db-only
-kubectl -n $NAMESPACE exec $POD_NAME -- cp $TRIVY_TEMP_DIR/db/metadata.json /home/scanner/.cache/trivy/db/
-kubectl -n $NAMESPACE exec $POD_NAME -- cp $TRIVY_TEMP_DIR/db/trivy.db /home/scanner/.cache/trivy/db/
-kubectl -n $NAMESPACE exec $POD_NAME -- rm -rf $TRIVY_TEMP_DIR
+kubectl -n $NAMESPACE exec $POD_NAME -- mkdir -p /home/scanner/.cache/trivy/db/ 
+cat $TRIVY_TEMP_DIR/db/metadata.json | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /home/scanner/.cache/trivy/db/metadata.json 1>/dev/null
+cat $TRIVY_TEMP_DIR/db/trivy.db | kubectl -n $NAMESPACE exec $POD_NAME -i -- tee /home/scanner/.cache/trivy/db/trivy.db 1>/dev/null
 ```
 
 **Trivy Version <= v0.22.0**

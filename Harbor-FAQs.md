@@ -153,6 +153,11 @@ Then restart harbor-db container or pod, it will pickup the configuration from e
    [**A**] If users deploy a harbor instance via harbor-helm, they can set trivy.vulnType to `os` only, instead of the default value of 
    `os,library`, so that the Language-specific packages or associated library packages will not be scanned for vulnerabilities.
 
+4. How to configure Trivy scan when Harbor is behind a proxy?
+   [**A**] Users may need to set an allow list in proxy of these URLs related to Trivy scanning:
+* [ghcr.io](http://ghcr.io/)
+* [search.maven.org](http://search.maven.org/), alternatively set `offline_scan: true` to avoid sending API requests to identify dependencies.
+
 ## Pulling and pushing images
 1. Why can not push image 192.168.0.1/hello-world:latest to Harbor?
 

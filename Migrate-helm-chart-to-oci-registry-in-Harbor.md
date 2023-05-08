@@ -14,7 +14,7 @@ docker run -it --rm -v <path to chart storage directory>:/chart_storage \
 -v <path to harbor root.ca file>:/usr/local/share/ca-certificates/harbor_ca.crt \
  firstfloor/migrate-chart:0.1.0 --hostname <harbor hostname> --password <harbor admin password>
 ```
-After the command is complete, check the migration_errors.txt file to see if there is any error. If there is no error, all helm charts should be pushed to the Harbor successfully.
+After the command is complete, check the <path to chart storage directory>/migration_errors.txt file to see if there is any error. If there is no error, all helm charts should be pushed to the Harbor successfully.
 
 
 ## Verify

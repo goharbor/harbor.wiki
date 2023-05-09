@@ -75,7 +75,7 @@ spec:
     persistentVolumeClaim:
       claimName: <helm_install_name>-harbor-chartmuseum
 ```
-The <helm_install_name> should be replaced to the real name of your Harbor helm installation.
+The <helm_install_name> should be replaced to the real name of your Harbor helm installation. the `<helm_install_name>-harbor-chartmuseum` should be identical to the previous chartmuseum PVC name. 
 ```
 kubectl create -f my-pod.yaml
 ```

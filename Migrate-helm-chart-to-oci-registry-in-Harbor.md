@@ -76,6 +76,9 @@ spec:
       claimName: <helm_install_name>-harbor-chartmuseum
 ```
 The <helm_install_name> should be replaced to the real name of your Harbor helm installation.
+```
+kubectl create -f my-pod.yaml
+```
 
 2. Run the following command to copy the chart data into local:
 ```

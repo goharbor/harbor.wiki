@@ -4,7 +4,7 @@ This guide explains how to migrate your Helm chart files(chartmuseum) to OCI cha
 
 Make sure that **the source Harbor registry** version is **v2.7.x or lower** before proceeding with the migration.
 * If you're using Harbor with docker-compose or Harbor Tile, skip to step 5. 
-* If you're using Harbor-helm or TKG packages, follow the steps 1-4.
+* If you're using Harbor-helm or TKG packages, follow the steps 1-5.
 
 1. Set up a new Harbor registry(**temp Harbor registry**) on your local machine using the online/offline installer, or use an existing one with version **v2.7.x** . Make sure **not** to install this registry instance on **Kubernetes**.
 
@@ -51,4 +51,37 @@ The helm push command pushes the provenance file if it exists in the same direct
 helm pull oci://<harbor fqdn>/helm-test/harbor --version 1.7.3
 # the previous keyring to sign the chart is exported to secring.gpg
 helm verify harbor-1.7.3.tgz --keyring=secring.gpg
+```
+
+### Question 3: If my Harbor instance is upgrade to 2.8, How to migrate the helm chart to Harbor with OCI helm chart?
+Create a pod with this yaml
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+spec:
+  containers:
+  - name: busybox
+    image: busybox
+    command:
+      - sleep
+      - infinity
+    volumeMounts:
+    - name: chartmuseum-data
+      mountPath: /chart_storage
+  volumes:
+  - name: chartmuseum-data
+    persistentVolumeClaim:
+      claimName: <helm_install_name>-harbor-chartmuseum
+```
+The <helm_install_name> should be replaced to the real name of your Harbor helm installation.
+
+Run the following command to copy the chart data into local:
+```
+kubectl cp my-pod:/chart_storage <path to local dir>
+```
+Check if chart files are stored in the <path to local dir>/chart_storage, then delete the temporary pod
+```
+kubectl delete pod my-pod --force
 ```

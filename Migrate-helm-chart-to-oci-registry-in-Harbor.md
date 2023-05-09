@@ -54,7 +54,7 @@ helm verify harbor-1.7.3.tgz --keyring=secring.gpg
 ```
 
 ### Question 3: If my Harbor instance is upgrade to 2.8, How to migrate the helm chart to Harbor with OCI helm chart?
-1. Create a pod with this yaml
+1. Create a pod with this my-pod.yaml
 ```
 apiVersion: v1
 kind: Pod

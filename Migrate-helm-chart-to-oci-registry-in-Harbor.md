@@ -85,7 +85,7 @@ kubectl create -f my-pod.yaml
 kubectl cp my-pod:/chart_storage <path to local dir>
 ```
 
-3. Check if chart files are stored in the <path to local dir>/chart_storage, then delete the temporary pod
+3. Check if chart files are stored in the <path to local dir>/chart_storage, then delete the temporary pod, and run migrate step 5.
 ```
 kubectl delete pod my-pod --force
 ```

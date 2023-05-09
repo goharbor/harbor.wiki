@@ -1,35 +1,40 @@
 ## Migrate steps
 
-For the Harbor instance installed with docker-compose or Harbor Tile, skip to step 5. 
+This guide explains how to migrate your Helm chart files(chartmuseum) to OCI chart files. 
 
-For the Harbor instance installed with Harbor-helm or TKG packages, follow the step 1-4.
+Make sure that the source Harbor registry version is **v2.7.* or lower** before proceeding with the migration.
+* If you're using Harbor with docker-compose or Harbor Tile, skip to step 5. 
+* If you're using Harbor-helm or TKG packages, follow the steps 1-4.
 
-1. Set up another local Harbor server (install with offline installer), or any existing local Harbor server with version > 2.2.x and installed with offline installer, please do not install this harbor instance on kubernetes.
+1. Set up a new Harbor registry(**temp Harbor registry**) on your local machine using the online/offline installer, or use an existing one with version **2.2.x or higher**. Make sure **not** to install this registry instance on **Kubernetes**.
 
-2. Log in to the local Harbor server, and create a registry point to the source Harbor
+2. Log in to **the temp Harbor registry** and create a new registry point to **the source Harbor registry**.
 
-3. Create a replication rule to replicate all helm charts in your project to the local Harbor.
+3. Create a replication rule to copy all helm charts of **the source Harbor registry** to **the temp Harbor registry**.
 
-4. After replication, all helm chart files should be found in the /data/chart_storage
+4. Once replication is complete, all your Helm chart files should be available in the /data/chart_storage directory.
 
-5. Run the following command to push helm chart to oci registry
+5. To convert and push the OCI Helm charts to **the source Harbor registry**, run the following command in a terminal:
 ```
-docker run -it --rm -v <path to chart storage directory>:/chart_storage \
--v <path to harbor root.ca file>:/usr/local/share/ca-certificates/harbor_ca.crt \
- firstfloor/migrate-chart:1.0.0 --hostname <harbor hostname> --password <harbor admin password>
+docker run -it --rm -v <path_to_chart_storage_directory>:/chart_storage \
+-v <path_to_the_source_harbor_registry__root.ca>:/usr/local/share/ca-certificates/harbor_ca.crt \
+ firstfloor/migrate-chart:1.0.0 --hostname <the_hostname_of_source_harbor_registgry> --password <the_admin_password_of_source_harbor_registgry>
 ```
-After the command is complete, check the `<path to chart storage directory>/migration_errors.txt` file to see if there is any error. If there is no error, all helm charts should be pushed to the Harbor successfully.
+
+After the command completes, check the <path_to_chart_storage_directory>/migration_errors.txt file to see if there are any errors. If there are no errors, all Helm charts should be pushed to Harbor successfully.
 
 
 ## Verify
+
+To verify that the migration was successful, follow these steps:
   
-1.  Install the helm chart with oci registry, verify your helm chart work with oci.
+1.  Install the Helm chart with OCI registry and verify that it works:
 ```
-helm install myrelease oci://<harbor_fqdn>/<project>/<helm reponame> --version <chart version>
+helm install myrelease oci://<the_hostname_of_source_harbor_registgry>/<project>/<helm_reponame> --version <chart_version>
 ```
-2. The new helm chart could be pushed to the source Harbor with this command
+2. The new Helm chart can be pushed to the source Harbor with this command:
 ```
-helm push harbor-1.7.3.tgz  oci://<harbor_fqdn>/<project>/
+helm push harbor-1.7.3.tgz  oci://<the_hostname_of_source_harbor_registgry>/<project>/
 ```
 
 ## Questions

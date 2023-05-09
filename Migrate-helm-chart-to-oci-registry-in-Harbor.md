@@ -6,7 +6,7 @@ Make sure that **the source Harbor registry** version is **v2.7.x or lower** bef
 * If you're using Harbor with docker-compose or Harbor Tile, skip to step 5. 
 * If you're using Harbor-helm or TKG packages, follow the steps 1-4.
 
-1. Set up a new Harbor registry(**temp Harbor registry**) on your local machine using the online/offline installer, or use an existing one with version **2.2.x or higher**. Make sure **not** to install this registry instance on **Kubernetes**.
+1. Set up a new Harbor registry(**temp Harbor registry**) on your local machine using the online/offline installer, or use an existing one with version **v2.7.x** . Make sure **not** to install this registry instance on **Kubernetes**.
 
 2. Log in to the temp Harbor registry and create a new registry point to the source Harbor registry.
 

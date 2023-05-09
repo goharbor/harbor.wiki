@@ -21,7 +21,7 @@ docker run -it --rm -v <path_to_chart_storage_directory>:/chart_storage \
  firstfloor/migrate-chart:1.0.0 --hostname <the_hostname_of_source_harbor_registgry> --password <the_admin_password_of_source_harbor_registgry>
 ```
 
-After the command completes, check the <path_to_chart_storage_directory>/migration_errors.txt file to see if there are any errors. If there are no errors, all Helm charts should be pushed to Harbor successfully.
+After the command completes, check the <path_to_chart_storage_directory>/migration_errors.txt file to see if there are any error. If there are no error, all Helm charts should be pushed to Harbor successfully.
 
 
 ## Verify

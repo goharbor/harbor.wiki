@@ -2,19 +2,19 @@
 
 This guide explains how to migrate your Helm chart files(chartmuseum) to OCI chart files. 
 
-Make sure that the source Harbor registry version is **v2.7.* or lower** before proceeding with the migration.
+Make sure that **the source Harbor registry** version is **v2.7.x or lower** before proceeding with the migration.
 * If you're using Harbor with docker-compose or Harbor Tile, skip to step 5. 
 * If you're using Harbor-helm or TKG packages, follow the steps 1-4.
 
 1. Set up a new Harbor registry(**temp Harbor registry**) on your local machine using the online/offline installer, or use an existing one with version **2.2.x or higher**. Make sure **not** to install this registry instance on **Kubernetes**.
 
-2. Log in to **the temp Harbor registry** and create a new registry point to **the source Harbor registry**.
+2. Log in to the temp Harbor registry and create a new registry point to the source Harbor registry.
 
-3. Create a replication rule to copy all helm charts of **the source Harbor registry** to **the temp Harbor registry**.
+3. Create a replication rule to copy all helm charts of the source Harbor registry to the temp Harbor registry.
 
 4. Once replication is complete, all your Helm chart files should be available in the /data/chart_storage directory.
 
-5. To convert and push the OCI Helm charts to **the source Harbor registry**, run the following command in a terminal:
+5. To convert and push the OCI Helm charts to the source Harbor registry, run the following command in a terminal:
 ```
 docker run -it --rm -v <path_to_chart_storage_directory>:/chart_storage \
 -v <path_to_the_source_harbor_registry__root.ca>:/usr/local/share/ca-certificates/harbor_ca.crt \

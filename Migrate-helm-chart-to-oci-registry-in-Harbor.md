@@ -1,6 +1,6 @@
 ## Migrate steps
 
-For the Harbor instances installed with docker-compose or Harbor Tile, skip to step 5. 
+For the Harbor instance installed with docker-compose or Harbor Tile, skip to step 5. 
 
 For the Harbor instance installed with Harbor-helm or TKG packages, follow the step 1-4.
 

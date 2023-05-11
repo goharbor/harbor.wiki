@@ -73,14 +73,14 @@ spec:
   volumes:
   - name: chartmuseum-data
     persistentVolumeClaim:
-      claimName: <helm_install_name>-harbor-chartmuseum
+      claimName: <chartmuseum PVC name>
 ```
-The <helm_install_name> should be replaced to the real name of your Harbor helm installation. the `<helm_install_name>-harbor-chartmuseum` should be identical to the previous chartmuseum PVC name. 
+The <chartmuseum PVC name> should be replaced with the previous chartmuseum PVC name.
 ```
 kubectl create -f my-pod.yaml
 ```
 
-2. Run the following command to copy the chart data into local:
+2. Run the following command to copy the chart data to local:
 ```
 kubectl cp my-pod:/chart_storage <path to local dir>
 ```

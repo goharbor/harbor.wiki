@@ -24,9 +24,7 @@
 
 1. How to initialized Harbor DB when use external database.
 
-    [**A**] Please refer [load-harbor-db-schema] 
-    (https://github.com/vmware/harbor/blob/master/docs/high_availability_installation_guide.md#load-harbor-db- 
-    schema)
+    [**A**] No need to initialize database.
 
 1. Can't find the download certificate button
 

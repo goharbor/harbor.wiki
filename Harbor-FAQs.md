@@ -24,7 +24,7 @@
 
 1. How to initialized Harbor DB when use external database.
 
-    [**A**] No need to initialize database.
+    [**A**] No need to initialize database manually.
 
 1. Can't find the download certificate button
 

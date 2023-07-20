@@ -467,3 +467,27 @@ If the tag and its digest information are cached locally, then it won't send the
 Sometimes when deploy application in kubernetes, why the repository's pull count is not updated?
 
 [**A**] It is the implementation of the container runtime, first it sends a HEAD request to the registry, and then the client gets the digest of the manifest from the response, and if there is any image in the local cache with the same digest, it uses the image in the local cache and skip to pull the image, that is why the pull count is not updated. Only GET requests to manifest update the pull count, HEAD requests have no impact on the pull count.
+
+# external redis username-password usage
+
+There's a known issue that upstream distribution(util v2.8.2)do not support redis auth via username-password. See more details [issues-18892](https://github.com/goharbor/harbor/issues/18892)
+
+This issue would not affect harbor functionalities, such as image pull/push, scan, or GC, but would have minor impact on distribution push/pull performance, especially for cloud storage like s3, when you are using external redis and configured a username. So if you care about the registry performance, please follow the guidance to set up your Redis server that allow your to bypass this limitation, otherwise you could just ignore it. 
+
+you need guarantee that `requirepass` set up in the redis.conf is same as the password set for acl user, and could connect to redis server successfully.
+```shell
+## redis.conf
+requirepass:foobar
+
+## set user password same as requirepass
+acl setuser virginia >foobar
+
+## test connection
+redis-cli -h <host> -p 6379 -a foobar
+10.**.**.**:6379> ping
+PONG
+
+redis-cli -h <host> -p 6379 --user virginia --pass foobar
+10.**.**.**:6379> ping
+PONG
+```

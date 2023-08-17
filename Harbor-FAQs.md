@@ -251,6 +251,10 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
 
    [**A**] Refer to this issue: https://github.com/goharbor/harbor/issues/9193#issuecomment-1317557916
 
+4. How to configure VMware Workspace One as the OIDC provider
+ 
+   [**A**] Refer to this post: https://www.catbird.se/2023/08/harbor-authentication-oidc-with-vmware-workspace-one-access/   
+
 ## LDAP
 1. When auth mode is changed to ldap_auth, all LDAP users can login harbor, How to let only users in a group can login?
 

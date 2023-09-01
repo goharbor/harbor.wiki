@@ -1,4 +1,4 @@
-Starting from version 2.9.0, Harbor has deprecated support for Notary v1. For users who rely on artifact signing, we recommend choosing either [Cosign](https://github.com/sigstore/cosign) or [Notation](https://github.com/notaryproject/notation) (Notary v2 experimental) as the alternative solutions.
+Starting from version 2.9.0, Harbor has deprecated support for Notary v1. For users who rely on artifact signing, we recommend choosing either [Cosign](https://github.com/sigstore/cosign) or [Notation(experimental)](https://github.com/notaryproject/notation) (Notary v2) as the alternative solutions.
 
 Migrating Notary Signatures:
 

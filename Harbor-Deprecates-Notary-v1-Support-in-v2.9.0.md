@@ -2,7 +2,7 @@ Starting from version 2.9.0, Harbor has deprecated support for Notary v1. For us
 
 Migrating Notary Signatures:
 
-It is important to note that Notary v1 does not support storing signatures using the OCI format, which is the standard format for Cosign or Notation signatures. As a result, there is no straightforward way to migrate Notary v1 signatures to the OCI artifact format.
+Please note that Notary v1 does not support storing signatures using the OCI format, which is the standard format for Cosign or Notation signatures. As a result, there is no straightforward way to migrate Notary v1 signatures to the OCI artifact format.
 
 Managing Notary Signatures:
 

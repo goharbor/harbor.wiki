@@ -56,7 +56,7 @@ If Harbor is deployed with docker-compose, you could try to run the migration sc
 You could run the following command to upgrade the database schema:
 copy and execute the following content in upgrade SQL files, the file name is <schema_version>_<harbor_version>_schema.up.sql,
 the version should cover all versions between the current version and the target version.
-for example, if you are upgrading from 2.6.0 to 2.6.1, you should copy and execute the following content in files subsequently:
+for example, if you are upgrading from 2.6.0 to 2.6.1, you should copy and run the following SQL script in files subsequently:
    https://github.com/goharbor/harbor/tree/main/make/migrations/postgresql/0091_2.6.2_schema.up.sql 
    https://github.com/goharbor/harbor/tree/main/make/migrations/postgresql/0100_2.7.0_schema.up.sql
 

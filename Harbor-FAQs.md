@@ -34,6 +34,32 @@
 
     [**A**] This may caused by Golang version upgrading to `1.5.0`. Which force the SAN extension included in cert file. So you need to add SAN to your certs file. More information please refer [this](https://github.com/goharbor/website/pull/172)
 
+# Upgrade
+
+1. Harbor upgrade failed with the error message:
+failed to migrate the database, error: Dirty database version 80. Fix and force version.
+
+ [**A**] First, reset the is dirty to false and roll back to the previous version.
+for example, if you are upgrade from 2.6.0 to 2.7.0, you should run the following command:
+```
+update schema_migrations set version = 90, dirty=false where 1 = 1" registry
+```
+Where 90 is the schema version number for 2.6.0, you can find the version number in the table schema_migration/postgresql folder and <schema_version>_<harbor_version>_schema.up.sql file.
+
+Then, you could try the following steps to upgrade manually:
+
+If Harbor is deployed with Helm, you could try to upgrade Harbor with the helm upgrade with 
+enableMigrateHelmHook=true, it will run the migration job before the upgrade.
+
+If Harbor is deployed with docker-compose, you could try to run the migration script manually with SQL cli tool.
+
+You could run the following command to upgrade the database schema:
+copy and execute the following content in upgrade SQL files, the file name is <schema_version>_<harbor_version>_schema.up.sql,
+the version should cover all versions between the current version and the target version.
+for example, if you are upgrading from 2.6.0 to 2.6.1, you should copy and execute the following content in files subsequently:
+   https://github.com/goharbor/harbor/tree/main/make/migrations/postgresql/0091_2.6.2_schema.up.sql 
+   https://github.com/goharbor/harbor/tree/main/make/migrations/postgresql/0100_2.7.0_schema.up.sql
+
 # Usage
 
 

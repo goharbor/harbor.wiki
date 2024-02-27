@@ -61,7 +61,7 @@ for example, if you are upgrading from 2.6.0 to 2.6.1, you should copy and run t
    https://github.com/goharbor/harbor/tree/main/make/migrations/postgresql/0100_2.7.0_schema.up.sql
 
 2. Harbor upgrade failed with following error message in core.log
-   database "registry" does not exist (SQLSTATE 3D000)
+   `database "registry" does not exist (SQLSTATE 3D000)`
 
 [**A**] Please check if the database upgrade is successful by comparing the data folder /data/database/pg13 and /data/database/pg14, if successful their size should be on the same scale. when Harbor upgrades to a new version, it might cause the database upgrade, if the database version is different, it requires migrating the old data files to new data files, for example, migrate /data/database/pg13 to /data/database/pg14, if there is no enough free disk space, then the migration fail and the size of  /data/database/pg13 and /data/database/pg14 have a large difference. to solve this issue, you need to stop the harbor instance, resize the disk size, remove the /data/database/pg14 folder, and start the harbor instance, the built-in migrator will migrate /data/database/pg13 to /data/database/pg14 again.
 

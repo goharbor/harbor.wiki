@@ -137,7 +137,14 @@ Then restart harbor-db container or pod, it will pickup the configuration from e
 As described in issue https://github.com/goharbor/harbor/issues/17544, user found two repositories with the same name in a project, but there is a unique constraint for repository name in database.
 
 [**Root cause**]: Postgresql use glibc to sort string data and create index, the unique constraint relies on the index to check if the current key exist. in glibc2.28, there is a [change](https://wiki.postgresql.org/wiki/Locale_data_changes) caused the sorting order change. The upgrade from Harbor v2.2.x to v2.3.0 happens to span across this fix. it means that indexes created before v2.3.0 may be invalid after upgrade to v2.3.0 and the postgres will use the invalid indexes until you delete them and reindex manually. the invalid index causes the unique constraint invalid. especially when the string contains special characters such as `-`,`_`,`$`,`#`,`%` mixed with alphabets.
-
+To verify if the repository name is duplicated:
+Login to the Harbor database and run the following SQL:
+```
+		SELECT name, count(*) cnt
+		FROM repository
+		GROUP BY name
+		HAVING COUNT(*) > 1
+```
 To solve this issue you should cleanup duplicated records with this workaround: https://github.com/goharbor/harbor/issues/17544#issuecomment-1257385150
 
 It may impact the latest Harbor version and all tables with unique constraint column, because the invalid indexes persist until you delete them manually. 

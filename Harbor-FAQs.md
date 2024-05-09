@@ -519,7 +519,7 @@ Sometimes when deploy application in kubernetes, why the repository's pull count
 
 [**A**] It is the implementation of the container runtime, first it sends a HEAD request to the registry, and then the client gets the digest of the manifest from the response, and if there is any image in the local cache with the same digest, it uses the image in the local cache and skip to pull the image, that is why the pull count is not updated. Only GET requests to manifest update the pull count, HEAD requests have no impact on the pull count.
 
-# external redis username-password usage
+## external redis username-password usage
 
 There's a known issue that upstream distribution(util v2.8.2)do not support redis auth via username-password. See more details [issues-18892](https://github.com/goharbor/harbor/issues/18892)
 
@@ -542,3 +542,48 @@ redis-cli -h <host> -p 6379 --user virginia --pass foobar
 10.**.**.**:6379> ping
 PONG
 ```
+## Cosign Signatures Accessory
+There's a [known issue 19788](https://github.com/goharbor/harbor/issues/19788) before Harbor v2.9.1(fixed in v2.9.2) that while replication, the cosign signature may landing before the subject artifact which would cause the signature is not related to its subject and do not showing on the UI properly. It is been fixed in v2.9.2 and later releases to support pushing accessory and subject in either order by [PR-19906](https://github.com/goharbor/harbor/pull/19906). You need to check and manually correct the data if the issue occurs in your instance.
+- Step1 Checking `artifact_accessory` table in the database, while having rows with `subject_artifact_id` is 0
+```
+docker exec -it <harbor-db-container> /bin/bash
+
+postgres [ / ]$ psql -d registry
+
+registry=# select artifact_id, subject_artifact_id, digest, subject_artifact_digest from artifact_accessory where subject_artifact_id=0;
+ artifact_id | subject_artifact_id |                                 digest                                  |                         subject_artifact_digest
+
+-------------+---------------------+-------------------------------------------------------------------------+------------------------------------------------------------------------
+-
+          51 |                   0 | sha256:797c18b8b1cc884c958a66083db7a61e76d879a2f13e1b2c325ef789c2966490 | sha256:af6e931e64717b56b1dbedfabe1a55b7847565535db1de6be106de9396777209
+          52 |                   0 | sha256:8de19060454181e8357d3810a30cd091e7c5b7c01873606847719a0da2288da9 | sha256:21e877678da29c1ad4411143639e0d3bcfe5dfd243b97ed5e1a9c31bae6aa11d
+(2 rows)
+
+```
+
+- Step2 Running bellowing SQL to do data corrections
+```
+DO $$
+DECLARE
+    acc RECORD;
+    art RECORD;
+BEGIN
+    FOR acc IN SELECT * FROM artifact_accessory where subject_artifact_id = 0
+    LOOP
+        SELECT * INTO art from artifact where digest = acc.subject_artifact_digest and repository_name = acc.subject_artifact_repo;
+        UPDATE artifact_accessory SET subject_artifact_id=art.id where id = acc.id;
+    END LOOP;
+END $$;
+```
+
+- Step3 Confirm in database `subject_artifact_id` is not 0 and could showing signature on the UI properly
+```
+registry=# select artifact_id, subject_artifact_id, digest, subject_artifact_digest from artifact_accessory;
+ artifact_id | subject_artifact_id |                                 digest                                  |                         subject_artifact_digest
+
+-------------+---------------------+-------------------------------------------------------------------------+------------------------------------------------------------------------
+-
+          51 |                  53 | sha256:797c18b8b1cc884c958a66083db7a61e76d879a2f13e1b2c325ef789c2966490 | sha256:af6e931e64717b56b1dbedfabe1a55b7847565535db1de6be106de9396777209
+          52 |                  54 | sha256:8de19060454181e8357d3810a30cd091e7c5b7c01873606847719a0da2288da9 | sha256:21e877678da29c1ad4411143639e0d3bcfe5dfd243b97ed5e1a9c31bae6aa11d
+(2 rows)
+``` 

@@ -542,7 +542,7 @@ redis-cli -h <host> -p 6379 --user virginia --pass foobar
 10.**.**.**:6379> ping
 PONG
 ```
-## Cosign Signatures Accessory
+## Cosign Signature Accessory
 There's a [known issue 19788](https://github.com/goharbor/harbor/issues/19788) before Harbor v2.9.1(fixed in v2.9.2) that while replication, the cosign signature may landing before the subject artifact which would cause the signature is not related to its subject and do not showing on the UI properly. It is been fixed in v2.9.2 and later releases to support pushing accessory and subject in either order by [PR-19906](https://github.com/goharbor/harbor/pull/19906). You need to check and manually correct the data if the issue occurs in your instance.
 - Step1 Checking `artifact_accessory` table in the database, while having rows with `subject_artifact_id` is 0
 ```

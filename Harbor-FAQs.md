@@ -587,3 +587,19 @@ registry=# select artifact_id, subject_artifact_id, digest, subject_artifact_dig
           52 |                  54 | sha256:8de19060454181e8357d3810a30cd091e7c5b7c01873606847719a0da2288da9 | sha256:21e877678da29c1ad4411143639e0d3bcfe5dfd243b97ed5e1a9c31bae6aa11d
 (2 rows)
 ``` 
+
+## Notation Signature Accessory
+Here's some tips you for your awareness,as of [Harbor v2.11.0](https://github.com/goharbor/harbor/releases/tag/v2.11.0) and [Notation v1.2.0](https://github.com/notaryproject/notation/releases/tag/v1.2.0-alpha.1) released and both fully support [distribution-spec v1.1](https://github.com/opencontainers/distribution-spec/tree/v1.1.0).
+ - Harbor recommend to explicitly set flag`--force-referrers-tag=false` while singing since Harbor supports [distribution-spec referrers-api](https://github.com/opencontainers/distribution-spec/blob/main/spec.md#enabling-the-referrers-api), this would avoid to generate unnecessary signature index for Harbor, hence, more smoothy experiences on signature verification, image copy and replications.
+```
+$ notation-v1.2 --force-referrers-tag=false sign xx.xx.xx.xxx/library/hello-world:latest
+```
+
+<img width="829" alt="Screenshot 2024-06-20 at 15 01 47" src="https://github.com/goharbor/harbor/assets/44956229/ef65a906-abfd-4a47-b7f6-cd1603846b34">
+
+ - If you forgot to disable the `force-referrers-tag` or choose to use the notation v1.2 default behavior, please be aware of this would pushing extra signature index while signing. Miss-behaving like delete the index solely, unselected copy or replication the index along with images would cause trouble for the next signing operations.
+```
+~$ notation-v1.2 sign xx.xx.xx.xxx/library/hello-world:latest
+```
+<img width="821" alt="Screenshot 2024-06-20 at 15 16 26" src="https://github.com/goharbor/harbor/assets/44956229/15eb578a-f4ac-4186-b021-8cb32aa49a04">
+

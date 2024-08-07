@@ -8,11 +8,11 @@ DockerHub | Fanjian Kong@Tencent(Harbor Maintainer) |  
 DTR | Greg@NA | NA
 Github CR | Fanjian Kong@Tencent(Harbor Maintainer) |  
 Gitlab | IxShaDoWxl@NA | NA
-Google GCR | Ziming Zhang@VMware | NA
-Harbor | Wang Yan@VMWare |  
+Google GCR | Ziming Zhang@VMware(Harbor Contributor) | NA
+Harbor | Wang Yan@VMWare(Harbor Maintainer) |  
 Huawei | Lei Yuan@Huawei | NA
 Jfrog Artifactory | Chenyu Zhang@VMware |  
-Quay | Chenyu Zhang@VMware |  
+Quay | Chenyu Zhang@VMware(Harbor Contributor) |  
 Tencent CR | Fanjian Kong@Tencent(Harbor Maintainer) |  
 Volc Engine CR | Yuchen Zhu@Bytedance |  
-Native | Wang Yan@VMWare |  
+Native | Wang Yan@VMWare(Harbor Maintainer) |  

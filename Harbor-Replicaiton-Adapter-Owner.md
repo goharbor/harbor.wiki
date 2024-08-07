@@ -11,7 +11,7 @@ Gitlab | IxShaDoWxl@NA | NA
 Google GCR | Ziming Zhang@VMware(Harbor Contributor) | NA
 Harbor | Wang Yan@VMWare(Harbor Maintainer) |  
 Huawei | Lei Yuan@Huawei | NA
-Jfrog Artifactory | Chenyu Zhang@VMware |  
+Jfrog Artifactory | Chenyu Zhang@VMware(Harbor Contributor) |  
 Quay | Chenyu Zhang@VMware(Harbor Contributor) |  
 Tencent CR | Fanjian Kong@Tencent(Harbor Maintainer) |  
 Volc Engine CR | Yuchen Zhu@Bytedance |  

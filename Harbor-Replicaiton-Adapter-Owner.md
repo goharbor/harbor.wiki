@@ -2,7 +2,7 @@
 Adapter Name | Owner | Active
 -- | -- | --
 Ali ACR | Fanjian Kong@Tencent(Harbor Maintainer) |  
-AWS ECR | Vincent Ni@Amazon | NA
+AWS ECR | Tejas Kumar@Keploy | 
 Azure ACR | Fanjian Kong@Tencent(Harbor Maintainer) |  
 DockerHub | Fanjian Kong@Tencent(Harbor Maintainer) |  
 DTR | Greg@NA | NA

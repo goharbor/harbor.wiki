@@ -9,7 +9,7 @@ Welcome to the Wiki homepage of Project Harbor!
 
 ## Release plans
 
-* [Release Plans](https://github.com/goharbor/harbor/wiki/Harbor-Roadmap)
+* [Current releases](https://github.com/goharbor/harbor/wiki/Release-plans)
 
 ## FAQs
 [Harbor FAQs](https://github.com/vmware/harbor/wiki/Harbor-FAQs)

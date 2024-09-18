@@ -29,4 +29,5 @@ RC2: TBD
 GA: TBD
 
 Candidate items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.13.0
+
 Work Items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Atarget%2F2.13.0

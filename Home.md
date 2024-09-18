@@ -7,7 +7,7 @@ Welcome to the Wiki homepage of Project Harbor!
 
 [Harbor Introduction](https://github.com/goharbor/community/blob/master/presentations/introduction/harbor101_uploaded.pdf.zip)
 
-## Roadmap
+## Release plans
 
 * [Release Plans](https://github.com/goharbor/harbor/wiki/Harbor-Roadmap)
 

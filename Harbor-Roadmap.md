@@ -1,4 +1,15 @@
 For the latest information on what's coming next in Harbor, please visit our project board. https://github.com/orgs/goharbor/projects/1
+## V2.12.0
+
+Feature Freeze: 15 Jul 2024 
+
+FC: 25/Sep 2024  ← Check the E2E test on the old Jenkins nightly.
+
+RC1: 09/Sep/2024→ depends on Jenkins migration.
+
+RC2: 23/Sep/2024 
+
+GA: 08/Oct/2024 
 
 ## V1.8.0 
 **Target date: 20th of May**

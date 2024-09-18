@@ -13,3 +13,20 @@ RC2: TBD
 GA: TBD
 
 Work Items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Atarget%2F2.12.0
+
+***
+
+## V2.13.0
+
+Feature Freeze: TBD
+
+FC: TBD
+
+RC1: TBD
+
+RC2: TBD
+
+GA: TBD
+
+Candidate items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.13.0
+Work Items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Atarget%2F2.13.0

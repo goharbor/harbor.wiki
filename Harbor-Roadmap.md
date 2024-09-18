@@ -1,4 +1,3 @@
-For the latest information on what's coming next in Harbor, please visit our project board. https://github.com/orgs/goharbor/projects/1
 ## V2.12.0
 
 Feature Freeze: 15 Jul 2024 

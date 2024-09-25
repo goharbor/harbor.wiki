@@ -4,13 +4,13 @@ This page tracks the milestone and workitems for the ongoing releases.
 
 Feature Freeze: 15 Jul 2024 
 
-FC: 25/Sep 2024  ← Check the E2E test on the old Jenkins nightly.
+FC: 25/Sep 2024 
 
-RC1: TBD
+RC1: 25/Oct 2024
 
 RC2: TBD
 
-GA: TBD
+GA: 08/Nov 2024
 
 Work Items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Atarget%2F2.12.0
 

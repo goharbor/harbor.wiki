@@ -281,7 +281,7 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
     Make sure the harbor server is running.
 
     ```
-    docker exec -it harbor-db
+    docker exec -it harbor-db bash
     psql -U postgres
     \c registry
     update harbor_user set salt='', password='' where user_id = 1; 

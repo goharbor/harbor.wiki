@@ -8,7 +8,7 @@ FC: 25/Sep 2024
 
 RC1: 25/Oct 2024
 
-RC2: TBD
+RC2: 07/Nov 2024
 
 GA: 08/Nov 2024
 

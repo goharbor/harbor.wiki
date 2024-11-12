@@ -10,22 +10,6 @@ Work items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+lab
 
 ***
 
-## v2.12.0
-
-Feature Freeze: 15, Jul 2024 
-
-FC: 25, Sep 2024
- 
-RC1: 25, Oct 2024
-
-RC2: 07, Nov 2024
-
-GA: 08, Nov 2024
-
-Work Items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Atarget%2F2.12.0
-
-***
-
 ## v2.13.0 (tentative)
 
 Feature Freeze: 13, Dec 2024

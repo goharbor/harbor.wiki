@@ -508,6 +508,25 @@ DROP INDEX IF EXISTS idx_audit_log_op_time;
       > rm -rf /data/redis/*
       > docker-compose up -d
 ```
+
+2. Why the GC job failed when the execution time exceed 24 hours
+
+Because job service is based on gocraft/work framework, it will expire the job status every 24 hours, the job still keep running after it exceeds 24 hours but it is invisible in the job service dashboard.
+To avoid this issue, for example, you need to expand time from 24 hours to 168
+
+Update the common/config/jobservice/env to add the following env
+
+```
+MAX_JOB_DURATION_SECONDS=604800
+```
+
+Update the common/config/jobservice/config.yml
+
+```
+reaper:
+  max_update_hours: 168
+```
+
 ## Proxy Cache
 ### Why it can't create tag after pulling image from proxy cache?
 Because harbor proxy relies on HEAD request to link the digest and the tag.

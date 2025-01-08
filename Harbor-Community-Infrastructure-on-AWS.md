@@ -18,6 +18,9 @@ The repository for the infrastructure is located [community-infrastructure](http
 
 ## Deployment 
 
+## Guides
+Additional guides, tutorials, playbooks related to running and operating harbor on AWS.
+
 ## Notes
 
 

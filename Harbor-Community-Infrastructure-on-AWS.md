@@ -11,7 +11,7 @@ The repository for the infrastructure is located [community-infrastructure](http
 * FluxCD
 * Ingress Nginx
 * [Harbor Helm Chart](https://github.com/goharbor/harbor-helm)
-* (Grafana Cloud)[https://grafana.com/orgs/vad1mo/stacks/982441]
+* [Grafana Cloud](https://grafana.com/orgs/vad1mo/stacks/982441)
 
 ## Architecture
 

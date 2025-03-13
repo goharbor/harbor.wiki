@@ -4,13 +4,13 @@ This page tracks the milestone and workitems for the ongoing releases.
 
 Feature Freeze: 20, Dec 2024
 
-Feature Complete(FC): 7, Mar 2025 
+Feature Complete(FC): 18, Mar 2025
 
-RC.1: 21, Mar 2025
+RC.1: 1, Apr 2025
 
-RC2: 3, Apr 2025
+RC2: 8, Apr 2025
 
-GA: 9, Apr 2025
+GA: 11, Apr 2025
 
 Candidate items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.13.0
 

@@ -14,12 +14,12 @@
 
     **Solution:**
     Make sure you have a /data directory and follow the step in [enable https] 
-    (https://github.com/vmware/harbor/blob/master/docs/configure_https.md)
+    (https://github.com/goharbor/harbor/blob/master/docs/configure_https.md)
 
 1. How to customize the port that Harbor listens on?
 
     [**A**] Please refer to the [installation guide] 
-    (https://github.com/vmware/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a- 
+    (https://github.com/goharbor/harbor/blob/master/docs/installation_guide.md#configuring-harbor-listening-on-a- 
     customized-port).
 
 1. How to initialized Harbor DB when use external database.
@@ -156,7 +156,7 @@ It may impact the latest Harbor version and all tables with unique constraint co
 
 1. Got `504 Gateway Time-out` error when replicating big images.
 
-    [**A**] Please refer to issue [3446](https://github.com/vmware/harbor/issues/3446).
+    [**A**] Please refer to issue [3446](https://github.com/goharbor/harbor/issues/3446).
 
 1. Can harbor send webhook notification like https://docs.docker.com/docker-hub/webhooks/ showing?
 
@@ -185,7 +185,7 @@ It may impact the latest Harbor version and all tables with unique constraint co
 
    [**A**] You can but you need to manually update the vulnerability database. please refer to this wiki: 
    [Import Clair vulnerability data] 
-   (https://github.com/vmware/harbor/blob/master/docs/import_vulnerability_data.md)
+   (https://github.com/goharbor/harbor/blob/master/docs/import_vulnerability_data.md)
 2. Scan all has been issued for a long while, but there still are some scanning tasks not completed. How can I fix it?
    
    [**A**] If the "Scan All" button is not disabled, you can click again. The new scanning processes will override the previous ones.

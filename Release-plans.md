@@ -1,17 +1,27 @@
-This page tracks the milestone and workitems for the ongoing releases.
+This page tracks the milestones and workitems for the ongoing releases.
 
-## v2.13.0
+## v2.12.3
 
-Feature Freeze: 20, Dec 2024
+GA: 7, May 2026
 
-Feature Complete(FC): 18, Mar 2025
+Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.12.3
 
-RC.1: 1, Apr 2025
+## v2.13.1
 
-RC2: 8, Apr 2025
+GA: 15, May 2026
 
-GA: 11, Apr 2025
+Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.12.3%20label%3Atarget%2F2.13.1 
 
-Candidate items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.13.0
+## v2.14.0
 
-Work Items: https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Atarget%2F2.13.0
+Feature Freeze: 23, May 2025
+
+Feature Complete(FC): 30, July 2025
+
+RC.1: TBD
+
+GA: End of August, 2025
+
+Candidate items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Acandidate%2F2.14.0
+
+Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.14.0%20 

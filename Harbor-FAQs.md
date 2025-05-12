@@ -529,10 +529,7 @@ reaper:
 
 ## Proxy Cache
 ### Why it can't create tag after pulling image from proxy cache?
-Because harbor proxy relies on HEAD request to link the digest and the tag.
-If the tag and its digest information are cached locally, then it won't send the HEAD request to the server, then the Harbor doesn't link the tag and the digest.
-
-Another possible root cause: because the goroutine(https://github.com/goharbor/harbor/blob/main/src/server/middleware/repoproxy/proxy.go#L327) Harbor will not create the tag if the artifact is not cached in 600 seconds. 
+see: https://github.com/goharbor/harbor/wiki/Why-it-can't-create-tag-after-pulling-image-from-proxy-cache%3F
 
 ## Why it doesn't count the pull request from Kubernetes
 

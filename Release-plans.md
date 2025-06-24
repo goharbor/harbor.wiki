@@ -1,17 +1,5 @@
 This page tracks the milestones and workitems for the ongoing releases.
 
-## v2.12.3
-
-GA: 7, May 2026
-
-Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.12.3
-
-## v2.13.1
-
-GA: 15, May 2026
-
-Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.12.3%20label%3Atarget%2F2.13.1 
-
 ## v2.14.0
 
 Feature Freeze: 23, May 2025

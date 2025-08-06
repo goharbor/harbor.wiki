@@ -4,7 +4,7 @@ This page tracks the milestones and workitems for the ongoing releases.
 
 Feature Freeze: 23, May 2025
 
-Feature Complete(FC): 30, July 2025
+Feature Complete(FC): 12, Aug 2025
 
 RC.1: TBD
 

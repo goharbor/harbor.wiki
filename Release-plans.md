@@ -17,6 +17,7 @@ Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aope
 ## v2.14.1
 
 Feature Complete(FC): 30, Sep 2025
+
 GA: Mid Oct, 2025
 
 ## v2.15.0

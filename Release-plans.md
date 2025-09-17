@@ -22,10 +22,14 @@ GA: Mid Oct, 2025
 
 ## v2.15.0
 
-Feature Freeze: TBD
+Feature Freeze: 31, Oct 2025
 
-Feature Complete(FC): TBD
+Feature Complete(FC): end of Year 2025
 
 RC.1: TBD
 
-GA: Jan, 2026
+GA: Jan/Feb, 2026
+
+Candidate: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Acandidate%2F2.15.0 
+
+Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.15.0

@@ -1,24 +1,24 @@
 This page tracks the milestones and workitems for the ongoing releases.
 
-## v2.14.1
+## v2.14.2
 
-Feature Complete(FC): 30, Sep 2025
+RC.1 7th Jan 2026
+GA: 12th Jan 2026
 
-GA: Early Nov 2025
+## v2.13.4
 
-## v2.13.3
-
-GA: Early Nov 2025
+RC.1 7th Jan 2026
+GA: 9th Jan 2026
 
 ## v2.15.0
 
 Feature Freeze: 31, Oct 2025
 
-Feature Complete(FC): end of Year 2025
+Feature Complete(FC): 26 Jan, 2025
 
-RC.1: TBD
+RC.1: 12 Feb 2026
 
-GA: Jan/Feb, 2026
+GA: 6th March, 2026
 
 Candidate: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Acandidate%2F2.15.0 
 

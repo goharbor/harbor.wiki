@@ -3,11 +3,13 @@ This page tracks the milestones and workitems for the ongoing releases.
 ## v2.14.2
 
 RC.1 7th Jan 2026
+
 GA: 12th Jan 2026
 
 ## v2.13.4
 
 RC.1 7th Jan 2026
+
 GA: 9th Jan 2026
 
 ## v2.15.0

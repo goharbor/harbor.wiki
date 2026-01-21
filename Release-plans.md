@@ -14,15 +14,4 @@ Candidate: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen
 
 Work items: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Atarget%2F2.15.0
 
-## v2.14.2
-
-RC.1 7th Jan 2026
-
-GA: 12th Jan 2026
-
-## v2.13.4
-
-RC.1 7th Jan 2026
-
-GA: 9th Jan 2026
 

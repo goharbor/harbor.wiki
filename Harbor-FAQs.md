@@ -330,6 +330,16 @@ curl -X POST -u <USER>:<PASSWORD> -H "Content-type: application/json" -H "X-Xsrf
 Copy the LDAP certificate, for example, ldap_ca.crt to this directory and restart the Harbor, 
 The certificate is added to the trust store of the core container, and then you could enable “Verify Cert” in the LDAP configuration.
 
+1. Failed to verify LDAP server with error: error: ldap server network timeout. 
+
+    [**A**] Because golang 1.20 disabled the RSA cipher suite in the TLS handshake by default, some LDAP server/ActiveDirectory may still use RSA cipher suite for TLS handshake, need to use this option to enable RSA cipher suite in the client(harbor-core).
+
+    Update common/config/core/env, add an environment variable
+    ```
+    GODEBUG="tlsrsakex=1"
+     ```
+    Restart Harbor and try connect LDAP again.
+
 ## CVE-2019-16097
 
 1. How can I workaround the CVE-2019-16097?

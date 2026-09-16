@@ -18,7 +18,7 @@ As depicted in the above diagram, Harbor comprises the following components plac
 
 **k-v storage:** formed by Redis, provides data cache functions and supports temporarily persisting job metadata for the job service.
 
-**data storage:** multiple storages supported for data persistence as backend storage of registry and chart museum. For checking more details, please refer to the driver list document at [distribution website](https://distribution.github.io/distribution/storage-drivers/).
+**data storage:** multiple storages supported for data persistence as backend storage of registry. For checking more details, please refer to the driver list document at [distribution website](https://distribution.github.io/distribution/storage-drivers/).
 
 **Database**: stores the related metadata of Harbor models, like projects, users, roles, replication policies, tag retention policies, scanners, charts, and images. PostgreSQL is adopted.
 

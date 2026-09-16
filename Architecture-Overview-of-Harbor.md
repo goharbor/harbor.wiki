@@ -18,7 +18,7 @@ As depicted in the above diagram, Harbor comprises the following components plac
 
 **k-v storage:** formed by Redis, provides data cache functions and supports temporarily persisting job metadata for the job service.
 
-**data storage:** multiple storages supported for data persistence as backend storage of registry and chart museum. For checking more details, please refer to the driver list document at [docker website](https://docs.docker.com/registry/storage-drivers/) and [ChartMuseum GitHub repository](https://github.com/chartmuseum/storage).
+**data storage:** multiple storages supported for data persistence as backend storage of registry and chart museum. For checking more details, please refer to the driver list document at [distribution website](https://distribution.github.io/distribution/storage-drivers/).
 
 **Database**: stores the related metadata of Harbor models, like projects, users, roles, replication policies, tag retention policies, scanners, charts, and images. PostgreSQL is adopted.
 
@@ -38,7 +38,7 @@ As depicted in the above diagram, Harbor comprises the following components plac
 * Config Manager: Covers the management of all the system configurations, like authentication type settings, email settings, and certificates, etc..
 * Project Management: Manages the base data and corresponding metadata of the project, which is created to isolate the managed artifacts.
 * Quota Manager: Manages the quota settings of projects and performs the quota validations when new pushes happened.
-* Chart Controller: Proxy the chart related requests to backend `chartmuseum` and provides several extensions to improve chart management experiences.
+* Chart Controller: Provides several extensions to improve chart management experiences.
 * Retention Manager: Manages the tag retention policies and perform and monitor the tag retention processes
 * Content Trust: add extensions to the trust capability provided by backend Notary to support the smoothly content trust process. At present, only container images are supported to sign.
 * Replication Controller: Manages the replication policies and registry adapters, triggers and monitors the concurrent replication processes. Many registry adapters are implemented:
@@ -68,15 +68,11 @@ As depicted in the above diagram, Harbor comprises the following components plac
 
 **GC Controller:** manages the online GC schedule settings and start and track the GC progress.
 
-**Chart Museum:** a 3rd party chart repository server providing chart management and access APIs. To learn more details, check [here](https://chartmuseum.com).
-
 **Docker Registry:** a 3rd party registry server, responsible for storing Docker images and processing Docker push/pull commands. As Harbor needs to enforce access control to images, the Registry will direct clients to a token service to obtain a valid token for each pull or push request.
-
-**Notary:** a 3rd party content trust server, responsible for securely publishing and verifying content. To learn more details, check [here](https://github.com/theupdateframework/notary).
 
 ### Consumers
 
-As a standard cloud-native artifact registry, the related clients will be naturally supported, like docker CLI, notary client, OCI compatible client like Oras, and Helm. Besides those clients, Harbor also provides a web portal for the administrators to easily manage and monitor all the artifacts.
+As a standard cloud-native artifact registry, the related clients will be naturally supported, like docker CLI, OCI compatible client like Oras, and Helm. Besides those clients, Harbor also provides a web portal for the administrators to easily manage and monitor all the artifacts.
  
 **Web Portal:** a graphical user interface to help users manage images on the Registry
 

@@ -2,11 +2,11 @@ This page tracks the milestones and workitems for the ongoing releases.
 
 ## v2.16.0
 
-Feature Complete(FC): Mid August 2026
+Feature Complete(FC): 30 Sep 2026
 
-RC: Late August 2026
+RC: 16 October 2026
 
-GA: Mid September 2026
+GA: 30 October 2026
 
 Candidate: https://github.com/goharbor/harbor/issues?q=is%3Aissue%20state%3Aopen%20label%3Acandidate%2F2.16.0 
 
